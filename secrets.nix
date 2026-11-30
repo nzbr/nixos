@@ -42,15 +42,22 @@ with builtins; with lib;
     find = dir: map (path: removePrefix "${toString ./.}/" (toString path)) (findModules "" dir);
     genAgeConfig =
       keys: dir:
-      listToAttrs (
-        map
-          (file:
-          nameValuePair
-            (if hasSuffix ".age" file then file else "${file}.age")
-            { publicKeys = keys; }
+      warnIf
+        (any
+          (key: !(hasPrefix "age1pq1" key || hasPrefix "age1tagpq1" key))
+          keys
+        )
+        "Non-post-quantum age recipients found for ${toString dir}"
+        (listToAttrs
+          (map
+            (file:
+              nameValuePair
+                (if hasSuffix ".age" file then file else "${file}.age")
+                { publicKeys = keys; }
+            )
+            (find dir)
           )
-          (find dir)
-      );
+        );
   in
   foldl recursiveUpdate { } (
     [
