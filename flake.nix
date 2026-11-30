@@ -263,10 +263,19 @@
           buildInputs =
             let
               ifAvailable = collection: package: (orElse collection system { ${package} = [ ]; }).${package};
+              agenix = ifAvailable inputs.agenix.packages "agenix";
+              devAgenix = pkgs.writeShellScriptBin "agenix" ''
+                for arg in "$@"; do
+                  if [[ "$arg" == "-i" || "$arg" == "--identity" ]]; then
+                    exec ${agenix}/bin/agenix "$@"
+                  fi
+                done
+                exec ${agenix}/bin/agenix -i "$HOME/.config/age/identity.age" "$@"
+              '';
               packages =
                 with pkgs; (flatten [
                   nix
-                  (ifAvailable inputs.agenix.packages "agenix")
+                  (if lib.isDerivation agenix then devAgenix else [ ])
                   graphviz
                   morph
                   nh # nixos-rebuild etc wrapper
