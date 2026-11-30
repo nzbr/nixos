@@ -32,22 +32,18 @@ in
       (
         root != null
         && (hasAttr "ssh" (readDir "${root}/host/${config.networking.hostName}"))
-        && (hasAttr "permafrost.age" (readDir "${root}/host/${config.networking.hostName}/ssh"))
+        && (hasAttr "hetzner.age" (readDir "${root}/host/${config.networking.hostName}/ssh"))
       )
       {
-        age.secrets."ssh/permafrost" = {
+        age.secrets."ssh/hetzner" = {
           owner = "root";
           mode = "0600";
         };
         programs.ssh.extraConfig = ''
-          Host permafrost-backup
-            HostName permafrost.dragon-augmented.ts.net
-            User ${config.networking.hostName}
-            IdentityFile ${config.nzbr.assets."ssh/permafrost"}
           Host hetzner
             HostName u523435.your-storagebox.de
             Port 23
-            IdentityFile ${config.nzbr.assets."ssh/permafrost"}
+            IdentityFile ${config.nzbr.assets."ssh/hetzner"}
         '';
       })
   ];
