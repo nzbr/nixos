@@ -14,7 +14,7 @@ let
 in
 {
   options.nzbr = with types; {
-    agenix.enable = mkEnableOption "Decrypt age-encrypted assets using the systems SSH host keys";
+    agenix.enable = mkEnableOption "Decrypt age-encrypted assets using the system identities";
 
     assets = mkOption {
       type = attrsOf str;
@@ -63,8 +63,7 @@ in
       )
       {
         identityPaths = [
-          "/etc/ssh/ssh_host_ed25519_key"
-          "/etc/ssh/ssh_host_rsa_key"
+          "/var/lib/agenix.key"
         ];
         secrets = listToAttrs (
           map
