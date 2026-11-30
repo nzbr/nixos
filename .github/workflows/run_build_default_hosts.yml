@@ -12,9 +12,7 @@ jobs:
         config:
           - '{"runner": "ubuntu-24.04", "host": "earthquake"}'
           - '{"runner": "ubuntu-24.04", "host": "firestorm"}'
-          - '{"runner": "ubuntu-24.04", "host": "permafrost"}'
           - '{"runner": "ubuntu-24.04", "host": "pulsar"}'
-          - '{"runner": "ubuntu-24.04-arm", "host": "buildpi"}'
           - '{"runner": "ubuntu-24.04-arm", "host": "shockwave"}'
     runs-on: ${{ fromJson(matrix.config).runner }}
     env:
