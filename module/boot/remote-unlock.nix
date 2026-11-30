@@ -31,6 +31,12 @@ in
         ssh = {
           enable = true;
           port = 22;
+          extraConfig = ''
+            HostKeyAlgorithms -ssh-rsa*,rsa-sha2-*
+            PubkeyAcceptedAlgorithms -ssh-rsa*,rsa-sha2-*
+            HostbasedAcceptedAlgorithms -ssh-rsa*,rsa-sha2-*
+            CASignatureAlgorithms -ssh-rsa*,rsa-sha2-*
+          '';
           authorizedKeys = config.users.users.root.openssh.authorizedKeys.keys;
           hostKeys = [
             "/etc/ssh/ssh_host_ed25519_key"

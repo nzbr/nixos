@@ -30,10 +30,6 @@ with builtins; with lib; {
             type = "ed25519";
             path = "/etc/ssh/ssh_host_ed25519_key";
           }
-          {
-            type = "rsa";
-            path = "/etc/ssh/ssh_host_rsa_key";
-          }
         ];
       };
 
