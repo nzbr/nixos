@@ -200,37 +200,37 @@
               nom = pkgs.nix-output-monitor;
             };
           };
-          "enrage" = pkgs.replaceVarsWith {
-            name = "enrage";
-            src = ./script/enrage;
+          "encrypt" = pkgs.replaceVarsWith {
+            name = "encrypt";
+            src = ./script/encrypt;
             dir = "bin";
             isExecutable = true;
-            meta.mainProgram = "enrage";
+            meta.mainProgram = "encrypt";
 
             replacements = {
-              inherit (pkgs) bash nix gnused rage;
+              inherit (pkgs) bash nix gnused age;
             };
           };
-          "rerage" = pkgs.replaceVarsWith {
-            name = "rerage";
-            src = ./script/rerage;
+          "rekey" = pkgs.replaceVarsWith {
+            name = "rekey";
+            src = ./script/rekey;
             dir = "bin";
             isExecutable = true;
-            meta.mainProgram = "rerage";
+            meta.mainProgram = "rekey";
 
             replacements = {
-              inherit (pkgs) bash nix gnused rage jq findutils parallel;
+              inherit (pkgs) bash nix gnused age jq findutils parallel;
             };
           };
-          "unrage" = pkgs.replaceVarsWith {
-            name = "unrage";
-            src = ./script/unrage;
+          "decrypt" = pkgs.replaceVarsWith {
+            name = "decrypt";
+            src = ./script/decrypt;
             dir = "bin";
             isExecutable = true;
-            meta.mainProgram = "unrage";
+            meta.mainProgram = "decrypt";
 
             replacements = {
-              inherit (pkgs) bash rage;
+              inherit (pkgs) bash age;
             };
           };
           "s3-collect-garbage" = pkgs.replaceVarsWith {

@@ -11,5 +11,5 @@ if [ -e "$FILE" ]; then
 fi
 
 set -euxo pipefail
-@rage@/bin/rage -i "${KEY}" -o "$FILE" -d "$1"
+@age@/bin/age -i "${KEY}" -o "$FILE" -d "$1"
 rm "$1"

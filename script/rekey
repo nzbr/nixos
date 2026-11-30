@@ -6,7 +6,7 @@ set -euxo pipefail
 function rekey {
     nixInstantiate=@nix@/bin/nix-instantiate
     sedBin=@gnused@/bin/sed
-    ageBin=@rage@/bin/rage
+    ageBin=@age@/bin/age
     agefile=$(realpath --relative-to=$PWD "$1")
     tmpfile="$(mktemp)"
 

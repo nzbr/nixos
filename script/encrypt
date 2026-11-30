@@ -16,7 +16,7 @@ done
 
 nixInstantiate=@nix@/bin/nix-instantiate
 sedBin=@gnused@/bin/sed
-ageBin=@rage@/bin/rage
+ageBin=@age@/bin/age
 
 set -euxo pipefail
 
