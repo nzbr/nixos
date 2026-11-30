@@ -281,9 +281,7 @@
                   (name: drv: pkgs.writeShellScriptBin name "set -ex\nexec ${pkgs.nix}/bin/nix run .#${name} \"$@\"")
                   scripts;
             in
-            [
-              (pkgs.linkFarmFromDrvs "devshell" packages)
-            ];
+            packages;
         };
 
         checks = {
