@@ -5,11 +5,13 @@ let
 
   # A new post-quantum age keypair can be generated with
   # nix shell nixpkgs#age -c age-keygen -pq -o /var/lib/agenix.key
+  # chmod 0600 /var/lib/agenix.key
 
   # To protect dev keys with a password:
   # mkdir -p ~/.config/age
   # nix shell nixpkgs#age -c age-keygen -pq -o /tmp/age-identity
   # nix run nixpkgs#age -- -p -o ~/.config/age/identity.age /tmp/age-identity
+  # chmod 0600 ~/.config/age/identity.age
   # rm /tmp/age-identity
 
   # All secrets are also encrypted for these pubkeys
