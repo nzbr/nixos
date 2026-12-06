@@ -127,8 +127,6 @@ in
             arc-menu-icon = 7;
             arc-menu-placement = "DTP";
             available-placement = [ false true false ];
-            # custom-menu-button-icon = "${pkgs.nixos-icons}/share/icons/hicolor/scalable/apps/nix-snowflake-white.svg";
-            custom-menu-button-icon = "${config.nzbr.assets."Start.png"}";
             custom-menu-button-icon-size = 24;
             custom-menu-button-text = "";
             default-menu-view = "Frequent_Apps";
@@ -139,7 +137,7 @@ in
             hot-corners = "Disabled";
             menu-button-appearance = "Icon";
             menu-button-disable-rounded-corners = true;
-            menu-button-icon = "Custom_Icon";
+            menu-button-icon = "resource:///org/gnome/shell/extensions/arcmenu/icons/scalable/actions/icon-arcmenu-logo-symbolic.svg";
             menu-hotkey = "Super_L";
             menu-lyout = "Default";
             multi-monitor = true;
