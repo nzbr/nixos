@@ -35,7 +35,6 @@ in
         exit = true;
         cert = true;
       };
-      # ceph.enable = true;
       ddns = {
         enable = true;
         domain = "earthquake.nzbr.de";
@@ -320,8 +319,6 @@ in
   services.syncthing.settings.folders.mp3.path = lib.mkForce "/mnt/hoard/media/MP3";
 
   nzbr.program.java.enable = true;
-
-  services.ceph.osd.daemons = [ "2" ];
 
   services.k3s = {
     enable = true;
