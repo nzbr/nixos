@@ -64,7 +64,7 @@ in
                     };
                   }
                 ];
-                image = "docker.io/osixia/openldap:latest";
+                image = "docker.io/osixia/openldap:1.5.0";
                 imagePullPolicy = "Always";
                 name = "openldap";
                 ports = [{
