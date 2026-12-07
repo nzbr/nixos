@@ -17,6 +17,7 @@ with builtins; with lib;
       (with inputs; {
         unstable = nixpkgs-unstable;
         master = nixpkgs-master;
+        "2611" = nixpkgs-2611;
         "2505" = nixpkgs-2505;
       });
   };

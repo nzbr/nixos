@@ -19,6 +19,7 @@ with builtins; with lib; {
         {
           services.syncthing = {
             enable = true;
+            package = pkgs."2611".syncthing;
             systemService = true;
             user = config.nzbr.user;
             group = "users";
@@ -81,14 +82,14 @@ with builtins; with lib; {
                         introducer = true;
                       };
 
-                      macos-vm.id = "24K2KDG-I5SD2KE-L3BR5C2-3EM4MTF-ITUVGLX-5OJCBXJ-AQDHMEZ-MX47KQW";
-                      hurricane-win.id = "ORTVEOF-CUZIQQI-HXPIVQW-FSS4B3F-JVSDTQV-GBB233Q-ESXFKKW-GWNPNQN";
-                      magnetar.id = "P2OE7AV-FBSSBQ6-36CIVTO-COUVSML-NPOBSBL-IBFNQYF-3MGIFEI-3MXOYQB";
-                      nebula.id = "3LXFJEH-7XU7B7X-C3UQNMD-OZ2UVYJ-2EGXDEW-SH22AMB-K6DHR53-X4SU7QO";
-                      pulsar-win.id = "A6YJTJX-B45QT6P-Y5RGB67-V6JZZXV-YBSSKEM-H7FJPHM-ARMNI5R-NFHZHQ7";
-                      uli.id = "ZOTIOGW-NRF4IWB-BXJGBLB-QGZLA6A-NEOX3CV-5DK5O2V-6PFKBXH-VK4F3AK";
-                      borealis.id = "PCEFGSJ-LCJ7MN5-AINGYGA-DK6B7XP-4OMKTI5-PKWUGPE-3M6BXOV-7FJPJAO";
-                      zenith.id = "UWXURLZ-GNULTAL-HAKXI7X-CJE6KHU-LZD5BUE-6HRVS4Z-BG36XMZ-4E2TTQX";
+                      # borealis.id = "PCEFGSJ-LCJ7MN5-AINGYGA-DK6B7XP-4OMKTI5-PKWUGPE-3M6BXOV-7FJPJAO";
+                      # hurricane-win.id = "ORTVEOF-CUZIQQI-HXPIVQW-FSS4B3F-JVSDTQV-GBB233Q-ESXFKKW-GWNPNQN";
+                      # macos-vm.id = "24K2KDG-I5SD2KE-L3BR5C2-3EM4MTF-ITUVGLX-5OJCBXJ-AQDHMEZ-MX47KQW";
+                      # magnetar.id = "P2OE7AV-FBSSBQ6-36CIVTO-COUVSML-NPOBSBL-IBFNQYF-3MGIFEI-3MXOYQB";
+                      # nebula.id = "3LXFJEH-7XU7B7X-C3UQNMD-OZ2UVYJ-2EGXDEW-SH22AMB-K6DHR53-X4SU7QO";
+                      # uli.id = "ZOTIOGW-NRF4IWB-BXJGBLB-QGZLA6A-NEOX3CV-5DK5O2V-6PFKBXH-VK4F3AK";
+                      pulsar-win.id = "G4LJTCP-K5TZNMH-RQJHHKU-LSGRKT4-JCECCK5-PX3KCYG-TZE3B6R-TN42UQQ";
+                      zenith.id = "IL5JUX2-QY5GPB5-UF3X2T3-ZT45I4U-UZLAUD6-2SS3BP6-OOV5JMG-LUFO2QY";
                     }
                   );
                 folders =
