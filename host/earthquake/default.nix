@@ -118,60 +118,37 @@ in
     supportedFilesystems = [ "zfs" ];
   };
 
-  environment.etc."lukskey" = {
-    source = config.nzbr.assets."lukskey";
-    mode = "0400";
-  };
-
-  fileSystems =
-    let
-      zfsOnLuks = name: uuid: {
-        device = "tmpfs";
-        fsType = "tmpfs";
-        options = [ "ro" "size=0" ];
-        encrypted = {
-          enable = true;
-          blkDev = "/dev/disk/by-uuid/${uuid}";
-          label = name;
-          keyFile = "/mnt-root/etc/lukskey";
-        };
-      };
-    in
-    {
-      "/" = {
-        device = "zroot/root";
-        fsType = "zfs";
-      };
-      "/boot" = {
-        device = "/dev/disk/by-uuid/C669-E056";
-        fsType = "vfat";
-        options = [ "fmask=0077" "dmask=0077" ];
-      };
-      "/tmp" = {
-        device = "tmpfs";
-        fsType = "tmpfs";
-        options = [ "size=16G" ];
-      };
-
-      "/run/.luks/cr_storage_1" = zfsOnLuks "cr_storage_1" "8f10e1ac-53df-452b-8036-dc957d346194";
-      "/run/.luks/cr_storage_2" = zfsOnLuks "cr_storage_2" "b61c0648-cccd-41fd-9e1b-5f2331d3a71e";
-      "/run/.luks/cr_storage_3" = zfsOnLuks "cr_storage_3" "dd8c521a-9539-480b-bfe6-49a0fe045016";
-
-      "/mnt/hoard" = {
-        device = "10.0.1.4:/nas";
-        fsType = "ceph";
-        options = [
-          "name=earthquake"
-          "mds_namespace=hoard"
-          "mon_addr=10.0.1.4"
-          "secretfile=${config.nzbr.assets."ceph-hoard.key"}"
-          "x-systemd.automount"
-          "x-systemd.idle-timeout=5m"
-          "noatime"
-          "_netdev"
-        ];
-      };
+  fileSystems = {
+    "/" = {
+      device = "zroot/root";
+      fsType = "zfs";
     };
+    "/boot" = {
+      device = "/dev/disk/by-uuid/C669-E056";
+      fsType = "vfat";
+      options = [ "fmask=0077" "dmask=0077" ];
+    };
+    "/tmp" = {
+      device = "tmpfs";
+      fsType = "tmpfs";
+      options = [ "size=16G" ];
+    };
+
+    "/mnt/hoard" = {
+      device = "10.0.1.4:/nas";
+      fsType = "ceph";
+      options = [
+        "name=earthquake"
+        "mds_namespace=hoard"
+        "mon_addr=10.0.1.4"
+        "secretfile=${config.nzbr.assets."ceph-hoard.key"}"
+        "x-systemd.automount"
+        "x-systemd.idle-timeout=5m"
+        "noatime"
+        "_netdev"
+      ];
+    };
+  };
 
 
 
