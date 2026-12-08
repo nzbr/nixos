@@ -146,7 +146,6 @@ in
                       nzbr.service.tailscale = mkIf cfg.tailscale {
                         enable = true;
                         exit = true;
-                        authkey = config.nzbr.assets."bridge.tskey";
                       };
 
                       system.stateVersion = config.system.stateVersion;

@@ -6,7 +6,6 @@ with builtins; with lib; {
     enable = mkEnableOption "Tailscale";
     exit = mkBoolOpt false;
     cert = mkEnableOption "Tailscale TLS certificate";
-    authkey = mkStrOpt config.nzbr.assets."tskey";
   };
 
   config =
@@ -27,42 +26,6 @@ with builtins; with lib; {
       systemd = {
 
         services = {
-          # create a oneshot job to authenticate to Tailscale
-          tailscale-up = rec {
-            description = "Automatic connection to Tailscale";
-
-            # make sure tailscale is running before trying to connect to tailscale
-            after = [ "network-pre.target" "tailscale.service" ];
-            requires = [ "tailscaled.service" ];
-            wants = after;
-            wantedBy = [ "tailscale.target" ];
-
-            # set this service as a oneshot job
-            serviceConfig.Type = "oneshot";
-
-            # have the job run this shell script
-            script =
-              let
-                options = concatStringsSep " " (flatten [
-                  (optional cfg.exit "--advertise-exit-node")
-                ]);
-              in
-              ''
-                # wait for tailscaled to settle
-                sleep 2
-
-                # check if we are already authenticated to tailscale
-                status="$(${tailscale} status -json | ${pkgs.jq}/bin/jq -r .BackendState)"
-                if ! [ $status = "Running" ]; then
-                  # authenticate with tailscale
-                  ${tailscale} up -authkey ''$(cat ${cfg.authkey}) ${options}
-                else
-                  # reconfigure but don't authenticate
-                  ${tailscale} up ${options}
-                fi
-              '';
-          };
-
           tailscale-cert = mkIf cfg.cert rec {
             description = "Tailscale TLS certificate";
 
