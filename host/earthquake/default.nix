@@ -14,6 +14,9 @@ in
 
     deployment.targetHost = "earthquake.dragon-augmented.ts.net";
 
+    # This is a proxmox VM, so it's externally encrypted
+    boot.remoteUnlock.enable = mkForce false;
+
     container = {
       watchtower.enable = true;
       gitlab = {
