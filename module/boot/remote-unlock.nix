@@ -19,7 +19,9 @@ in
 
   config = mkIf cfg.enable {
     boot.initrd = {
-      secrets = mkIf cfg.tailscale {
+      secrets = {
+        "/etc/pushbulletKey" = config.nzbr.assets.pushbulletKey;
+      } // optionalAttrs cfg.tailscale {
         "/var/lib/tailscale/tailscaled.state" = "/var/lib/tailscale/tailscaled.state";
       };
       kernelModules = mkIf cfg.tailscale [ "tun" "nf_tables" "nft_compat" ];
@@ -33,8 +35,12 @@ in
           port = 22;
           authorizedKeys = config.users.users.root.openssh.authorizedKeys.keys;
           hostKeys = [
-            "/etc/ssh/ssh_host_ed25519_key"
+            "/etc/ssh/ssh_host_rsa_key"
+            "/etc/ssh/ssh_host_mldsa44_ed25519_key"
           ];
+          extraConfig = ''
+            HostKeyAlgorithms -*ssh-ed25519*,*nistp256*
+          '';
         };
         postCommands =
           let
@@ -98,8 +104,7 @@ in
 
             {
               export PATH="$PATH":${pkgs.openssl}/bin
-              KEY=$(${pkgs.rage}/bin/rage -d -i /etc/ssh/ssh_host_ed25519_key ${inputs.self}/asset/pushbulletKey.age)
-              ${pkgs.curl}/bin/curl --silent -u "$KEY": -X POST https://api.pushbullet.com/v2/pushes --header 'Content-Type: application/json' --data-binary '{"type": "note", "title": "Remote Unlock", "body": "${config.networking.hostName} requests a password"}' >/dev/null
+              ${pkgs.curl}/bin/curl --silent -u "$(cat /etc/pushbulletKey)": -X POST https://api.pushbullet.com/v2/pushes --header 'Content-Type: application/json' --data-binary '{"type": "note", "title": "Remote Unlock", "body": "${config.networking.fqdn} requests a password"}' >/dev/null
             } || true
           '';
       };
