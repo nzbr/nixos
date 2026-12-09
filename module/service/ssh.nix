@@ -31,6 +31,8 @@ with builtins; with lib; {
           PermitRootLogin = "yes";
           X11Forwarding = true;
           HostKeyAlgorithms = "-*ssh-ed25519*,*nistp256*";
+          PubkeyAcceptedAlgorithms = "-*ssh-ed25519*,*nistp256*";
+          RequiredRSASize = 3072;
         };
         hostKeys = [
           {

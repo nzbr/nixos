@@ -40,6 +40,8 @@ in
           ];
           extraConfig = ''
             HostKeyAlgorithms -*ssh-ed25519*,*nistp256*
+            PubkeyAcceptedAlgorithms -*ssh-ed25519*,*nistp256*
+            RequiredRSASize 3072
           '';
         };
         postCommands =

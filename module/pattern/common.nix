@@ -74,6 +74,11 @@ with builtins; with lib;
       programs = {
         zsh.enable = true;
         ssh.startAgent = !config.services.gnome.gcr-ssh-agent.enable;
+        ssh.extraConfig = mkBefore ''
+          HostKeyAlgorithms -*ssh-ed25519*,*nistp256*
+          PubkeyAcceptedAlgorithms -*ssh-ed25519*,*nistp256*
+          RequiredRSASize 3072
+        '';
         mosh.enable = true;
       };
 
