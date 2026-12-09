@@ -409,7 +409,6 @@ in
         "bitwarden"
         "hedgedoc"
         "keycloak"
-        "matrixslidingsync"
         "n8n"
         "outline"
         "plausible"
