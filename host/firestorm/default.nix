@@ -404,10 +404,8 @@ in
   services.postgresql =
     let
       services = [
-        "bitwarden"
-        "hedgedoc"
+        # "hedgedoc"
         "keycloak"
-        "outline"
         "plausible"
         "synapse"
         "vaultwarden"
