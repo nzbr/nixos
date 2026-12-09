@@ -35,10 +35,6 @@ in
         exit = true;
         cert = true;
       };
-      ddns = {
-        enable = true;
-        domain = "earthquake.nzbr.de";
-      };
       # gitlab-runner.enable = true;
       borgbackup = {
         enable = true;
