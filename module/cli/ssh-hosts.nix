@@ -6,24 +6,30 @@ in
 {
   services.openssh.knownHosts = mkIf (root != null) (
     lib.listToAttrs
-      (map
+      (concatMap
         (hostname:
-          lib.nameValuePair
-            hostname
-            {
-              hostNames = filter (x: x != "") ([
-                hostname
-                "${hostname}.nzbr.de"
-                "${hostname}.nzbr.net"
-                "${hostname}.dragon-augmented.ts.net"
-              ]);
-              publicKeyFile = "${root}/host-key/${hostname}/ssh_host_ed25519_key.pub";
-            }
+          map
+            (key: lib.nameValuePair
+              "${hostname}/${key}"
+              {
+                hostNames = [
+                  hostname
+                  "${hostname}.nzbr.de"
+                  "${hostname}.nzbr.net"
+                  "${hostname}.dragon-augmented.ts.net"
+                ];
+                publicKeyFile = "${root}/host/${hostname}/${key}";
+              })
+            (attrNames (filterAttrs
+              (name: type: type == "regular" && match "ssh_host_.*_key[.]pub" name != null)
+              (readDir "${root}/host/${hostname}")))
         )
         (
           lib.mapAttrsToList
             (name: _: name)
-            (readDir "${root}/host-key")
+            (filterAttrs
+              (name: type: type == "directory")
+              (readDir "${root}/host"))
         )
       )
   );

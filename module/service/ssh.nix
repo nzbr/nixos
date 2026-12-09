@@ -24,15 +24,17 @@ with builtins; with lib; {
           KbdInteractiveAuthentication = false;
           PermitRootLogin = "yes";
           X11Forwarding = true;
+          HostKeyAlgorithms = "-*ssh-ed25519*,*nistp256*";
         };
         hostKeys = [
           {
-            type = "ed25519";
-            path = "/etc/ssh/ssh_host_ed25519_key";
+            type = "mldsa44-ed25519";
+            path = "/etc/ssh/ssh_host_mldsa44_ed25519_key";
           }
           {
             type = "rsa";
             path = "/etc/ssh/ssh_host_rsa_key";
+            bits = 4096;
           }
         ];
       };
