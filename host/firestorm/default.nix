@@ -361,7 +361,6 @@ in
       kadalu.enable = true;
       keycloak.enable = true;
       matrix.enable = true;
-      # n8n.enable = true;
       nextcloud.enable = true;
       nginx.enable = true;
       openldap.enable = true;
@@ -409,7 +408,6 @@ in
         "bitwarden"
         "hedgedoc"
         "keycloak"
-        "n8n"
         "outline"
         "plausible"
         "synapse"
