@@ -367,7 +367,6 @@ in
       # pingcheck.enable = true;
       plausible.enable = true;
       plex.enable = true;
-      # stash.enable = true;
       vaultwarden.enable = true;
     };
   };

@@ -1,5 +1,4 @@
 {
-  appscode = "https://charts.appscode.com/stable";
   bitnami = "https://charts.bitnami.com/bitnami";
   gitlab = "https://charts.gitlab.io";
   ingress-nginx = "https://kubernetes.github.io/ingress-nginx";

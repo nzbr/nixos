@@ -85,7 +85,6 @@
   #     openldap.enable = true;
   #     pingcheck.enable = true;
   #     plex.enable = true;
-  #     stash.enable = true;
   #     vaultwarden.enable = true;
   #   };
   # };

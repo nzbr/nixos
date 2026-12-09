@@ -5,7 +5,7 @@ let
 in
 {
   nirgenx.deployment.openldap = {
-    dependencies = [ "stash" "kadalu" ];
+    dependencies = [ "kadalu" ];
     steps = [
       (kube.createNamespace namespace)
       (config.nzbr.assets."k8s/openldap-secret.yaml")
@@ -170,89 +170,6 @@ in
           type = "ClusterIP";
         };
       }
-
-      # stash backup
-      (config.setupStashRepo namespace)
-      {
-        apiVersion = "stash.appscode.com/v1beta1";
-        kind = "BackupConfiguration";
-        metadata = {
-          inherit namespace;
-          name = "ldap-backup";
-        };
-        spec = {
-          repository.name = "wasabi-repo";
-          schedule = "0 2 * * *";
-          target = rec {
-            ref = {
-              apiVersion = "apps/v1";
-              kind = "Deployment";
-              name = "openldap";
-            };
-            volumeMounts = [
-              {
-                mountPath = "/var/lib/ldap";
-                name = "vol";
-                subPath = "database";
-              }
-              {
-                mountPath = "/etc/ldap/slapd.d";
-                name = "vol";
-                subPath = "config";
-              }
-            ];
-            paths = map (x: x.mountPath) volumeMounts;
-          };
-          runtimeSettings.container.securityContext = {
-            runAsUser = 0;
-            runAsGroup = 0;
-          };
-          retentionPolicy = {
-            name = "last-year";
-            keepDaily = 7;
-            keepWeekly = 4;
-            keepMonthly = 12;
-            prune = true;
-          };
-        };
-      }
-
-      # # stash restore
-      # {
-      #   apiVersion = "stash.appscode.com/v1beta1";
-      #   kind = "RestoreSession";
-      #   metadata = {
-      #     inherit namespace;
-      #     name = "ldap-restore";
-      #   };
-      #   spec = {
-      #     repository.name = "wasabi-repo";
-      #     target = rec {
-      #       ref = {
-      #         apiVersion = "apps/v1";
-      #         kind = "Deployment";
-      #         name = "openldap";
-      #       };
-      #       volumeMounts = [
-      #         {
-      #           mountPath = "/var/lib/ldap";
-      #           name = "vol";
-      #           subPath = "database";
-      #         }
-      #         {
-      #           mountPath = "/etc/ldap/slapd.d";
-      #           name = "vol";
-      #           subPath = "config";
-      #         }
-      #       ];
-      #       rules = [{ snapshots = ["3f774e74" "3ddebce9"]; }];
-      #     };
-      #     runtimeSettings.container.securityContext = {
-      #       runAsUser = 0;
-      #       runAsGroup = 0;
-      #     };
-      #   };
-      # }
 
     ];
   };

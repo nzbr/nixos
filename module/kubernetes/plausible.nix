@@ -310,43 +310,6 @@ in
         };
       }
 
-      # Stash Backup
-
-      (config.setupStashRepo namespace)
-
-      {
-        apiVersion = "stash.appscode.com/v1beta1";
-        kind = "BackupConfiguration";
-        metadata = {
-          inherit namespace;
-          name = "clickhouse-backup";
-        };
-        spec = {
-          repository.name = "wasabi-repo";
-          schedule = "0 2 * * *";
-          target = rec {
-            ref = {
-              apiVersion = "apps/v1";
-              kind = "Deployment";
-              name = "clickhouse";
-            };
-            volumeMounts = [{ name = "data"; mountPath = "/var/lib/clickhouse"; }];
-            paths = map (x: x.mountPath) volumeMounts;
-          };
-          runtimeSettings.container.securityContext = {
-            runAsUser = 0;
-            runAsGroup = 0;
-          };
-          retentionPolicy = {
-            name = "last-year";
-            keepDaily = 7;
-            keepWeekly = 4;
-            keepMonthly = 12;
-            prune = true;
-          };
-        };
-      }
-
     ];
   };
 }
