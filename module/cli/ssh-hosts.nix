@@ -14,7 +14,6 @@ in
               {
                 hostNames = [
                   hostname
-                  "${hostname}.nzbr.de"
                   "${hostname}.nzbr.net"
                   "${hostname}.dragon-augmented.ts.net"
                 ];
