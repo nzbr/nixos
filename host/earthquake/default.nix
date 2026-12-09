@@ -17,7 +17,7 @@ in
     container = {
       watchtower.enable = true;
       gitlab = {
-        enable = false;
+        enable = true;
         dataPath = "/mnt/hoard/lib/gitlab";
       };
     };
