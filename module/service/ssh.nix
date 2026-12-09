@@ -9,6 +9,12 @@ with builtins; with lib; {
       type = listOf str;
       default = [ ];
     };
+
+    authorizedKeys = mkOption {
+      description = "SSH public keys to add to the authorized_keys file";
+      type = listOf str;
+      default = [ ];
+    };
   };
 
   config =
@@ -41,7 +47,7 @@ with builtins; with lib; {
 
       users.users =
         let
-          keys = map
+          keys = cfg.authorizedKeys ++ map
             (host: (readFile' config.nzbr.foreignAssets.${host}."ssh/id_ed25519.pub"))
             (cfg.authorizedSystems);
         in
