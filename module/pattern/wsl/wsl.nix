@@ -99,6 +99,12 @@ with builtins; with lib; {
       # };
       # environment.variables.DISPLAY = ":1";
 
+      systemd.user.services.ssh-agent-bridge = {
+        wantedBy = [ "default.target" ];
+        serviceConfig.ExecStart = "${getExe pkgs.socat} \"UNIX-LISTEN:%t/ssh-agent-bridge.sock,fork,unlink-early,umask=077\" 'EXEC:/drv/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe -c \"npiperelay -ei -s $env:SSH_AUTH_SOCK\"'";
+      };
+      environment.variables.SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/ssh-agent-bridge.sock";
+
       environment.windowsPackages = with pkgs; [
         file
         nix
