@@ -217,7 +217,7 @@ in
                       reference = "{{.app.spec.source.targetRevision}}";
                     };
                   };
-              };
+                };
               triggers."trigger.on-status-change" = toJSON (
                 flatten (
                   map

@@ -51,9 +51,9 @@ with builtins; with lib;
         (listToAttrs
           (map
             (file:
-              nameValuePair
-                (if hasSuffix ".age" file then file else "${file}.age")
-                { publicKeys = keys; }
+            nameValuePair
+              (if hasSuffix ".age" file then file else "${file}.age")
+              { publicKeys = keys; }
             )
             (find dir)
           )

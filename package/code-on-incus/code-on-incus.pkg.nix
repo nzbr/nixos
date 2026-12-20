@@ -1,14 +1,13 @@
-{
-  lib,
-  buildGoModule,
-  pkg-config,
-  systemd,
-  incus,
-  iptables,
-  makeWrapper,
-  nftables,
-  inputs,
-  ...
+{ lib
+, buildGoModule
+, pkg-config
+, systemd
+, incus
+, iptables
+, makeWrapper
+, nftables
+, inputs
+, ...
 }:
 
 buildGoModule rec {

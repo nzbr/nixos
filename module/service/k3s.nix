@@ -84,8 +84,8 @@ with builtins; with lib; {
 
       environment.etc."rancher/k3s/registries.yaml".text = builtins.toJSON {
         mirrors = {
-          "docker.io" = {};
-          "registry.k8s.io" = {};
+          "docker.io" = { };
+          "registry.k8s.io" = { };
         };
       };
 

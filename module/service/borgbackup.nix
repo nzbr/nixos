@@ -187,7 +187,7 @@ with builtins; with lib; {
             commands = [
               {
                 before = "action";
-                when = ["create"];
+                when = [ "create" ];
                 run = [
                   (pkgs.writeShellScript "borg-pre-backup_snapshot" ''
                     set -euxo pipefail
@@ -263,7 +263,7 @@ with builtins; with lib; {
 
               {
                 after = "everything";
-                when = ["create"];
+                when = [ "create" ];
                 run = [
                   (pkgs.writeShellScript "borg-post-backup" ''
                     set -euxo pipefail
