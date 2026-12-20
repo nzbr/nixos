@@ -19,7 +19,6 @@ with builtins; with lib; {
         {
           services.syncthing = {
             enable = true;
-            package = pkgs."2611".syncthing;
             systemService = true;
             user = config.nzbr.user;
             group = "users";
