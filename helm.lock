@@ -4637,6 +4637,18 @@
       }
     },
     "aspnet-core": {
+      "9.5.15": {
+        "digest": "2e5ae1f312d2ec921ea5dfda16c7e26bb1bf9e0bc0001a73fd6265d4505968b8",
+        "url": "oci://registry-1.docker.io/bitnamicharts/aspnet-core:9.5.15"
+      },
+      "9.5.14": {
+        "digest": "5defcfcb58eaf4c2d3623ad718a589ac30336b1353bbfa2be28e87332dbc6c86",
+        "url": "oci://registry-1.docker.io/bitnamicharts/aspnet-core:9.5.14"
+      },
+      "9.5.13": {
+        "digest": "251dbaf1097f56d3701a77b036bfb654f2a93ba02b15ef29026fc0c7ead3f25f",
+        "url": "oci://registry-1.docker.io/bitnamicharts/aspnet-core:9.5.13"
+      },
       "9.5.12": {
         "digest": "88cde150922a0e368f4338f056b367a70094c0fde6471e4f5c8740d0f1098549",
         "url": "oci://registry-1.docker.io/bitnamicharts/aspnet-core:9.5.12"
@@ -24257,6 +24269,34 @@
       }
     },
     "haproxy": {
+      "4.2.31": {
+        "digest": "be871a091e67a173396cc206311ebf41632a45b3d2b279c64704d682affbbf97",
+        "url": "oci://registry-1.docker.io/bitnamicharts/haproxy:4.2.31"
+      },
+      "4.2.30": {
+        "digest": "836a5df53d355949269cf2c4ac828fbfffbd79bc9ba1c56d7851bc978842cd76",
+        "url": "oci://registry-1.docker.io/bitnamicharts/haproxy:4.2.30"
+      },
+      "4.2.29": {
+        "digest": "f86ce4e3fa874d3f72be5c257b1bd5345bf8247f90a55e8615f381f3e856a0d4",
+        "url": "oci://registry-1.docker.io/bitnamicharts/haproxy:4.2.29"
+      },
+      "4.2.28": {
+        "digest": "260999dacac8037d1ac6e5f3283dfb74e57cb7a40cac630558a5386229b14fca",
+        "url": "oci://registry-1.docker.io/bitnamicharts/haproxy:4.2.28"
+      },
+      "4.2.27": {
+        "digest": "1aab58916de60a22bfe303fb0a79df96b4ea7b5d97fb553a2429167eb8fc31fa",
+        "url": "oci://registry-1.docker.io/bitnamicharts/haproxy:4.2.27"
+      },
+      "4.2.26": {
+        "digest": "d44fb228e4e24185d4603e98ba566de39dbc2aca2e6d6a19225eceea3f0b6c1f",
+        "url": "oci://registry-1.docker.io/bitnamicharts/haproxy:4.2.26"
+      },
+      "4.2.25": {
+        "digest": "54cb288a93ef6e56551641cb72b00a66be0071a39357e589d744b3ba0b93e45f",
+        "url": "oci://registry-1.docker.io/bitnamicharts/haproxy:4.2.25"
+      },
       "4.2.24": {
         "digest": "6eb75c2ba549df41e2657587970fe6eca1b2ac8461544d9e740a166e592d8e3d",
         "url": "oci://registry-1.docker.io/bitnamicharts/haproxy:4.2.24"
@@ -37293,6 +37333,14 @@
       }
     },
     "mariadb": {
+      "28.1.11": {
+        "digest": "03bb1e966a9a8652903176fb007da8d0a96f4b3c337510cd524762c4332379f4",
+        "url": "oci://registry-1.docker.io/bitnamicharts/mariadb:28.1.11"
+      },
+      "28.1.10": {
+        "digest": "26f6bf9b539e24ec5a07d3231362c315e5c47bff420ba428bbb5dcfad0e286bf",
+        "url": "oci://registry-1.docker.io/bitnamicharts/mariadb:28.1.10"
+      },
       "28.1.9": {
         "digest": "1663266d0bcf229935eb69fcd295d0c2cac941e84c6f1b17234fd51deba9fd9c",
         "url": "oci://registry-1.docker.io/bitnamicharts/mariadb:28.1.9"
@@ -40275,6 +40323,18 @@
       }
     },
     "memcached": {
+      "8.8.11": {
+        "digest": "a3b1c379a0539d5cc3f3cd252452b887cb33fc41b829ea544620f5839ecd80ff",
+        "url": "oci://registry-1.docker.io/bitnamicharts/memcached:8.8.11"
+      },
+      "8.8.10": {
+        "digest": "180d1a27033b08edcea890e4cc25b278fe29f8b5f66c05a204765a42f007674a",
+        "url": "oci://registry-1.docker.io/bitnamicharts/memcached:8.8.10"
+      },
+      "8.8.9": {
+        "digest": "a109313f3f89cb7f54cc3d5b04ec3e834a26583528c64fc2b6fa567501e2536e",
+        "url": "oci://registry-1.docker.io/bitnamicharts/memcached:8.8.9"
+      },
       "8.8.8": {
         "digest": "1d2a4f87782350117744d874d13464888664b1e463146d5cbf60fedf52963687",
         "url": "oci://registry-1.docker.io/bitnamicharts/memcached:8.8.8"
@@ -44545,6 +44605,18 @@
       }
     },
     "mongodb": {
+      "20.0.26": {
+        "digest": "3bd4f9bc26c5f8f28332f980e4d6a8e9f3522ab625d17c11c407fa105d1eb91e",
+        "url": "oci://registry-1.docker.io/bitnamicharts/mongodb:20.0.26"
+      },
+      "20.0.25": {
+        "digest": "73bb5c5b2857d3f67b801da54349c444ffd0e0e921b814f71904e09d4a70a919",
+        "url": "oci://registry-1.docker.io/bitnamicharts/mongodb:20.0.25"
+      },
+      "20.0.24": {
+        "digest": "cefda8755fc50b7f5a4c85dd266943fc1a0bf84f384a0901f706e935bd719c62",
+        "url": "oci://registry-1.docker.io/bitnamicharts/mongodb:20.0.24"
+      },
       "20.0.23": {
         "digest": "f5f95b56730e8d53ef541465618acd3734794093d83ba95e2e3235531ea97175",
         "url": "oci://registry-1.docker.io/bitnamicharts/mongodb:20.0.23"
@@ -49407,6 +49479,18 @@
       }
     },
     "nginx": {
+      "25.2.22": {
+        "digest": "c6acecda0ab5ce754b456fc813891eb26494d357c43c472704417a20130a48fd",
+        "url": "oci://registry-1.docker.io/bitnamicharts/nginx:25.2.22"
+      },
+      "25.2.21": {
+        "digest": "a89c485da5204c0db4f31f5e9f1708297027095eea9f2a238161546ba4a764e0",
+        "url": "oci://registry-1.docker.io/bitnamicharts/nginx:25.2.21"
+      },
+      "25.2.20": {
+        "digest": "81b1ba05ba289192a037e1a1301ba8d2125498cff297cce2802dfacf1af2b1c7",
+        "url": "oci://registry-1.docker.io/bitnamicharts/nginx:25.2.20"
+      },
       "25.2.19": {
         "digest": "e1a4c1abc8cd8f26bc067df11ac122475cb9250aee70c9b37867ca202d583b08",
         "url": "oci://registry-1.docker.io/bitnamicharts/nginx:25.2.19"
@@ -55925,6 +56009,30 @@
       }
     },
     "postgresql": {
+      "18.12.34": {
+        "digest": "3b679881a648641234cabda0db4bb2736a0b62125c366b0a7b55563e41929679",
+        "url": "oci://registry-1.docker.io/bitnamicharts/postgresql:18.12.34"
+      },
+      "18.12.33": {
+        "digest": "577817e572f590aa8f25de2175f3b43b2e7574810fada86e92712e92d9eff41d",
+        "url": "oci://registry-1.docker.io/bitnamicharts/postgresql:18.12.33"
+      },
+      "18.12.32": {
+        "digest": "c131034cf518e3f1337494d2de470c7e1e09940a16f86a35690d0de37e21a96c",
+        "url": "oci://registry-1.docker.io/bitnamicharts/postgresql:18.12.32"
+      },
+      "18.12.31": {
+        "digest": "d69e56a49aa161c9ad388ea401ebd2f2061b7e6806595131125fb4e46dd78eb0",
+        "url": "oci://registry-1.docker.io/bitnamicharts/postgresql:18.12.31"
+      },
+      "18.12.30": {
+        "digest": "ddb994dfcf039f606801cd8d20630d8e4eaf7093cab33fc0f6170634c87553c7",
+        "url": "oci://registry-1.docker.io/bitnamicharts/postgresql:18.12.30"
+      },
+      "18.12.29": {
+        "digest": "9f68723297fb4c641437d11b98f675d04732f948bffb73f6b2050787d723865b",
+        "url": "oci://registry-1.docker.io/bitnamicharts/postgresql:18.12.29"
+      },
       "18.12.28": {
         "digest": "79674c60404d05c67c8dc89dd904ec1622ed223861e230af619fc892f39bdad0",
         "url": "oci://registry-1.docker.io/bitnamicharts/postgresql:18.12.28"
@@ -59681,6 +59789,18 @@
       }
     },
     "pytorch": {
+      "5.10.14": {
+        "digest": "ecb670289842931f24d379180a97c5eda62201cfa19ad4f0673c3baac43e9c88",
+        "url": "oci://registry-1.docker.io/bitnamicharts/pytorch:5.10.14"
+      },
+      "5.10.13": {
+        "digest": "5b83bb60af26622f9250052d1a7a505850097488ea2e96cf44061cfe9f934569",
+        "url": "oci://registry-1.docker.io/bitnamicharts/pytorch:5.10.13"
+      },
+      "5.10.12": {
+        "digest": "803e8db622264af844841f1059558e15db99f6f60886c7e58c3c194d834490d9",
+        "url": "oci://registry-1.docker.io/bitnamicharts/pytorch:5.10.12"
+      },
       "5.10.11": {
         "digest": "66988bdf5465b1d592ad305e4852d3dc1d01ef0d4bb363f34d6045b0980a9df5",
         "url": "oci://registry-1.docker.io/bitnamicharts/pytorch:5.10.11"
@@ -62039,6 +62159,22 @@
       }
     },
     "redis": {
+      "28.3.20": {
+        "digest": "bd5acc13c3c72db892c762983063409b3c3816567c95a2015f960b425ccb302b",
+        "url": "oci://registry-1.docker.io/bitnamicharts/redis:28.3.20"
+      },
+      "28.3.19": {
+        "digest": "8cb7c89c8b2f3a1a6efc26f46e02db65df80d6b8ff4f431dc53ab6c7eeeed806",
+        "url": "oci://registry-1.docker.io/bitnamicharts/redis:28.3.19"
+      },
+      "28.3.18": {
+        "digest": "5fe54cd5473d803b34474d4f6fd947c7b6646693d3f2532daab3a919b3c928a9",
+        "url": "oci://registry-1.docker.io/bitnamicharts/redis:28.3.18"
+      },
+      "28.3.17": {
+        "digest": "30453b6b16ea21a182f5deb751bd49d43e8013a118d4adef6b8c605038fdc270",
+        "url": "oci://registry-1.docker.io/bitnamicharts/redis:28.3.17"
+      },
       "28.3.16": {
         "digest": "16af4d7a8906bc7f2a8596edb0d616854861f77621690d2b2d6341e925e3aaec",
         "url": "oci://registry-1.docker.io/bitnamicharts/redis:28.3.16"
@@ -70435,6 +70571,18 @@
       }
     },
     "tomcat": {
+      "13.6.47": {
+        "digest": "04f830b07bee6c94d0a3eea7983ef356389a8aa58a808b9a7944d3b575ebc693",
+        "url": "oci://registry-1.docker.io/bitnamicharts/tomcat:13.6.47"
+      },
+      "13.6.46": {
+        "digest": "ea36131eeded3146b9a45aab4160af90c0500067999e33c806e2e5a320c41364",
+        "url": "oci://registry-1.docker.io/bitnamicharts/tomcat:13.6.46"
+      },
+      "13.6.45": {
+        "digest": "2ab4d164740439ab3517cae0c27bc30dab97925d0ee253bdbceddc7b16e0448c",
+        "url": "oci://registry-1.docker.io/bitnamicharts/tomcat:13.6.45"
+      },
       "13.6.44": {
         "digest": "3bf93aad3375241eae3fc72f2ce70e369717c15a1ea7fbda6dbe84450c745750",
         "url": "oci://registry-1.docker.io/bitnamicharts/tomcat:13.6.44"
@@ -71457,6 +71605,22 @@
       }
     },
     "valkey": {
+      "7.0.2": {
+        "digest": "18786ee40667d6a5ebde853c02af71654cd3a523de81c2826fd3418f6ac201c3",
+        "url": "oci://registry-1.docker.io/bitnamicharts/valkey:7.0.2"
+      },
+      "7.0.1": {
+        "digest": "0fe28e3a4e75ad1dc0ea1b090d077bec627469c9c795dd15413a176e76104694",
+        "url": "oci://registry-1.docker.io/bitnamicharts/valkey:7.0.1"
+      },
+      "7.0.0": {
+        "digest": "a05b01210b7c4c1ef1c2c48d4483c0f27520d4a4bbfb5e511e9ba5f1fcdd0e9a",
+        "url": "oci://registry-1.docker.io/bitnamicharts/valkey:7.0.0"
+      },
+      "6.3.21": {
+        "digest": "95ee5c0612ed42a609f5ee96c7e1c80cc6ecb4c1bdbcb41eb5bfc8ea643368fd",
+        "url": "oci://registry-1.docker.io/bitnamicharts/valkey:6.3.21"
+      },
       "6.3.19": {
         "digest": "f1fdb45c8a91a58e97187056f444588b8c4d091a1e013a9c00b523cb6aa439a8",
         "url": "oci://registry-1.docker.io/bitnamicharts/valkey:6.3.19"
@@ -74161,6 +74325,22 @@
       }
     },
     "wordpress": {
+      "34.2.16": {
+        "digest": "deb83afe2a3738fac15f1332b9c0be179d011a30ebdf75f28ec8e13e0db088f6",
+        "url": "oci://registry-1.docker.io/bitnamicharts/wordpress:34.2.16"
+      },
+      "34.2.15": {
+        "digest": "094339d0e121643901545e3686443dda4a6bebeb102613abcc0ab142726fb729",
+        "url": "oci://registry-1.docker.io/bitnamicharts/wordpress:34.2.15"
+      },
+      "34.2.14": {
+        "digest": "06dadf6dadfa72b0632b7306ce4137307055b1c3feb6f5153a849c3e05170818",
+        "url": "oci://registry-1.docker.io/bitnamicharts/wordpress:34.2.14"
+      },
+      "34.2.13": {
+        "digest": "e0bca0afc7977e597768d09fd9d6ad35d1cfe75fa2c3ad39b36f48a77eca9d95",
+        "url": "oci://registry-1.docker.io/bitnamicharts/wordpress:34.2.13"
+      },
       "34.2.12": {
         "digest": "b45c5f04ba143d9768b950f2efa151fc71d6d4aeaa4f8ced662dff8af653dfe4",
         "url": "oci://registry-1.docker.io/bitnamicharts/wordpress:34.2.12"
@@ -77173,6 +77353,1146 @@
       }
     },
     "artifact-registry": {
+      "5.53.2": {
+        "digest": "34c2771d9692a7dd9b6308e14542aed6546748a25ae3edd13712259c5d0f7dcb",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.53.2.tgz"
+      },
+      "5.53.1": {
+        "digest": "911b7fced601b1d5dd710351c97fe6d33bf86113627fa816dbf9205a2c758212",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.53.1.tgz"
+      },
+      "5.53.0": {
+        "digest": "333d439a77822046cf15f05849dab9cc078a76c7e91268c999dbb05f4eb8214f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.53.0.tgz"
+      },
+      "5.51.0": {
+        "digest": "b87f8865d639e6d1ee001383b548960fd8045b84223600ab5b7c8add854781e3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.51.0.tgz"
+      },
+      "5.50.1": {
+        "digest": "579f48d9cf9644275c42f2f5a7b687d3586a1e865c22cdc472f0139c6c796bb8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.50.1.tgz"
+      },
+      "5.50.0": {
+        "digest": "5abc67c1e9eaaa1ba66e6511a19ebf060aa36e591f75d0b7c5b3d952c4bb86c1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.50.0.tgz"
+      },
+      "5.49.2": {
+        "digest": "c1d78afff89042b93b26f020f304a6c148a602b07f154e90aa074b9d8c182dd8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.49.2.tgz"
+      },
+      "5.49.1": {
+        "digest": "de5f0193ef753966d3ddd3f27871448945035420a09f40be8ff873c6ddd8e492",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.49.1.tgz"
+      },
+      "5.49.0": {
+        "digest": "26b465242d960d6b5be5a97128a2d337fe7ca50fda022255583079460bdc9927",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.49.0.tgz"
+      },
+      "5.48.0": {
+        "digest": "d014f588eeb828aa139eba1f8fdf36fa740bf9388158f5b74092900da35edf97",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.48.0.tgz"
+      },
+      "5.47.0": {
+        "digest": "a2de4a265f8120be06efae56995fd9b6f351311464d2468746ece23b845d36e3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.47.0.tgz"
+      },
+      "5.46.5": {
+        "digest": "a23c0f9d93ad1d7c30301026aca3dc30314d8a9b8f22ee6f60ac25cd3f132869",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.46.5.tgz"
+      },
+      "5.46.4": {
+        "digest": "5bdb289a63fb758433629129262e43b10edfcf35ffe65c7b4955c21e79d27b4b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.46.4.tgz"
+      },
+      "5.46.2": {
+        "digest": "198b80f13b2330877fb8188322cea572a6c3eeec6d64afedf9aacea62ac63245",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.46.2.tgz"
+      },
+      "5.46.1": {
+        "digest": "d281e6e130ae0e6333781eb6a689e17579f57f9a912f7680a81e78551915b87d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.46.1.tgz"
+      },
+      "5.46.0": {
+        "digest": "fa68990df353efb9af3ac1604945608aa9aa912d5ef4286339fe5a5024d6b02b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.46.0.tgz"
+      },
+      "5.45.0": {
+        "digest": "e68243dc32d79e5c48e61e9181788887b87f1ed55aa188d80d9882ceacfe144a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.45.0.tgz"
+      },
+      "5.44.4": {
+        "digest": "4a2aa6293caab6ba1bd7ee98c0db345e3978a9f21a46a0eb22d7f1c3ee4752b0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.44.4.tgz"
+      },
+      "5.44.3": {
+        "digest": "619578bee0dde1643158c03c76d3773e378b067eeaaa43d07c5e5ec5c42a1e19",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.44.3.tgz"
+      },
+      "5.44.2": {
+        "digest": "2c1d6cd3778e2248c03f51180b46e98db21661bbf7f7b4e3047ffd78d5074b8a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.44.2.tgz"
+      },
+      "5.44.1": {
+        "digest": "35f78225c351286358e57272d5dff6f4862f4b88e0332bab1f23594253ab7a9d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.44.1.tgz"
+      },
+      "5.44.0": {
+        "digest": "2d94455791f00478747c788a8568fa30e735524105aab0bb999d46348583f4bc",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.44.0.tgz"
+      },
+      "5.43.0": {
+        "digest": "09ea819bfc993fb3177f6c943a79da0da410f9955edfe92aadaa9ad14a7880c4",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.43.0.tgz"
+      },
+      "5.42.1": {
+        "digest": "15451e5638b8d090ce3d15ea6ee7517ef0d0855b9e4370deaeeee0e773fe48dc",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.42.1.tgz"
+      },
+      "5.42.0": {
+        "digest": "56b11ac032982b96d3fb17f5eb8c320c6fc0a62ea9a4e2214479f120a0ae6df4",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.42.0.tgz"
+      },
+      "5.41.0": {
+        "digest": "b6df16fe57c210b2e6378b386a9ce36c8c3dc5d8c707ca9829beb1a6e29d5a5e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.41.0.tgz"
+      },
+      "5.40.0": {
+        "digest": "f4b754a292aff60e4a5de40d11aa2f612dcd2e851b37ed203e4d6d3439756b8f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.40.0.tgz"
+      },
+      "5.39.1": {
+        "digest": "b06fff5397eaf037be8492035d1c6f7dc2ee142746539217fbb6b555e559623f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.39.1.tgz"
+      },
+      "5.39.0": {
+        "digest": "8abcd5dfd6aea85e69b637976657dfb4daa11fc2c67aed23407ca55065deb27b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.39.0.tgz"
+      },
+      "5.38.1": {
+        "digest": "a74ed558ea4858c7f7b39116678ab901b00bc028b3ae7ea87b75d2002b3159a6",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.38.1.tgz"
+      },
+      "5.38.0": {
+        "digest": "e47aef3268526f31047990cb36286fefb2d9baad11418f6fc5df8f431ac999d3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.38.0.tgz"
+      },
+      "5.37.0": {
+        "digest": "0b838dfeddb9ac5dbd6126ad00541d818ad2aacedab9374d0bf3aaa439eb5706",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.37.0.tgz"
+      },
+      "5.36.0": {
+        "digest": "2d5865008aba1305b49d032d65c732f9b7ae6062be182131cd7183bd95e67037",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.36.0.tgz"
+      },
+      "5.35.0": {
+        "digest": "bf57fda4984f239f913c36dd9c5656682a521a1929f41615df0e257deaa5f028",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.35.0.tgz"
+      },
+      "5.34.0": {
+        "digest": "a99df25a266818b0820ac7fe8f98bcd04c4b4a14ae83c1e437497d6935386f1a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.34.0.tgz"
+      },
+      "5.33.4": {
+        "digest": "4e3f7860d65163ec6850677c104328e1aa9189c1021e7954fdaa4f177298d084",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.33.4.tgz"
+      },
+      "5.33.3": {
+        "digest": "fb6da51ed3029a3d26cfa7494e24e4cbcb5f2b83a9fdf511fedcd60df01d3dbd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.33.3.tgz"
+      },
+      "5.33.2": {
+        "digest": "cc9c4d19aa4dab87f801b712e5e2459389da386b612d13d879c75d3ea5273ab4",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.33.2.tgz"
+      },
+      "5.33.1": {
+        "digest": "89522ae983f6179a015855b9da689b7d0137525891f16dce664d53f348a3c6f1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.33.1.tgz"
+      },
+      "5.31.0": {
+        "digest": "f6e213ccb8f7f83676da0401eac795166a7cded1d86ba99143685c60e540ccfc",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.31.0.tgz"
+      },
+      "5.30.2": {
+        "digest": "de56c674476175b28a19e1cd8a6cd67f973cbe7cd8f4e6b694f77e2fd0094824",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.30.2.tgz"
+      },
+      "5.30.1": {
+        "digest": "6f2f093ae914a94be06ae7b86d929471981ee31085253a20e1c284444f5be328",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.30.1.tgz"
+      },
+      "5.30.0": {
+        "digest": "5bdc43c8497083a0047a13732f77e2e19cba90a28552e9dbd3271c15722118ec",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.30.0.tgz"
+      },
+      "5.29.0": {
+        "digest": "9f84f2f2087ab1eecb0356828da081d00423d8a775194477a131caf52e21b47a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.29.0.tgz"
+      },
+      "5.28.1": {
+        "digest": "3e55f9eb8547e426e93896a6f1f624435f3bbeaac0e46652322c278a4c2cf32d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.28.1.tgz"
+      },
+      "5.28.0": {
+        "digest": "da1002546f63ef92dae827eb4165dafbcf30f2ff8e1a9dbef00aa5ef91738a93",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.28.0.tgz"
+      },
+      "5.27.1": {
+        "digest": "07cecfa049e6f36084297254f19c5be8020ee3fb515b9d5d9db6b51676720a0d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.27.1.tgz"
+      },
+      "5.27.0": {
+        "digest": "55be1fcfb8d124b4f13f6395b6afe7abd66e5cc6bbfebe47e63a32176085615a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.27.0.tgz"
+      },
+      "5.26.0": {
+        "digest": "c43f4ca63b65f1796feb51d473e1feab7a66bfd07548f46178eeefda0f798e37",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.26.0.tgz"
+      },
+      "5.25.0": {
+        "digest": "574bf376f456c8c38b6ba7f2c29685ea004361b553e4dfbbe0e1f7c3b479ed54",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.25.0.tgz"
+      },
+      "5.24.0": {
+        "digest": "d30bdca394dc70cf981d402bdd339e69a7989a349760b96a5c69e2b74eb0d10f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.24.0.tgz"
+      },
+      "5.23.2": {
+        "digest": "f1d23465c0dccc9b5dcf2bb0dd5c811745c836b4f88ea35a328b48098d260dfd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.23.2.tgz"
+      },
+      "5.23.1": {
+        "digest": "a4017901c3ab6f3a3f612f5f61734a1cd28abcf177fb3335b7d8311486dcfb0c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.23.1.tgz"
+      },
+      "5.23.0": {
+        "digest": "d4aabc62b932b896aeaaff15e207bfe6b934986b1793a2203e5ee8d276643367",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.23.0.tgz"
+      },
+      "5.22.1": {
+        "digest": "395db3999aae51e81df14e48eaf75e1988a619c7bd72bd43728e94a1753b9a42",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.22.1.tgz"
+      },
+      "5.22.0": {
+        "digest": "9595ca2bd1b8f79a12c362f3ee339c9a970e0a94765e89d5b54ec5c31af6f96b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.22.0.tgz"
+      },
+      "5.21.1": {
+        "digest": "05aaae4ee8b98ac1eb1661ce3784aa7017921cdbad0817577bc7456b9d4bd0fe",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.21.1.tgz"
+      },
+      "5.21.0": {
+        "digest": "a42faa38490e40f948a3bd68dca0dd15cb1e87d7395ec55c2c546a9bdc4a143f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.21.0.tgz"
+      },
+      "5.20.0": {
+        "digest": "26e6bee23098066c9b7f38501a836352801dcd340eb5a863dbb51d574e0d7fa5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.20.0.tgz"
+      },
+      "5.19.1": {
+        "digest": "bd79c13a32dd65241df48ebf549ddfa98d6ffc68bca298cbceba0ef1131f89a3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.19.1.tgz"
+      },
+      "5.19.0": {
+        "digest": "d75733866a7016f56b9b638e5f97f8771c41a951a05825ba5cfaf8ba39c93c50",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.19.0.tgz"
+      },
+      "5.18.0": {
+        "digest": "adca6dbcd2671d05798295075a17f9738a6f3e63dbf36a33c7e1bbb137e05408",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.18.0.tgz"
+      },
+      "5.17.1": {
+        "digest": "c80483fd38166fde044db1a58dde1cad7729df307287df677cb29bc7034d0e64",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.17.1.tgz"
+      },
+      "5.16.1": {
+        "digest": "3c21456cd2068b297a42f11892b68f14e2396e0cbc961da57e48368375f4b204",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.16.1.tgz"
+      },
+      "5.16.0": {
+        "digest": "4f3f3ad80f984cc4bce8cf51e3f771ab8db363a986749dce2eda5c4fa4ec402c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.16.0.tgz"
+      },
+      "5.15.0": {
+        "digest": "54b9804de7655e660a103dc2dacaa80b878dab24e02d257ba047dd1d3787a143",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.15.0.tgz"
+      },
+      "5.14.1": {
+        "digest": "3da68e23462375a64ccffb83121bafcb2fa23c79f883a278af4d4be151269104",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.14.1.tgz"
+      },
+      "5.14.0": {
+        "digest": "b2aeead3987ed8f9ace8931dafe3a824faf3a6db79e05ecb8ffa0f196e1c6df9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.14.0.tgz"
+      },
+      "5.13.0": {
+        "digest": "d391dd04edc7c4fe20fa2ac0b28fa1ea1311eb97e4f6aed7e8c1996961c97b75",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.13.0.tgz"
+      },
+      "5.12.1": {
+        "digest": "b8bd1add5b708324a153621bd2afb405caa362f475a0e93cfca775ce8107f9b3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.12.1.tgz"
+      },
+      "5.12.0": {
+        "digest": "7a6fa130a16f77a7590e7c2485293cc0d96939361984ebe921bb7c4fdbb53348",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.12.0.tgz"
+      },
+      "5.11.0": {
+        "digest": "25f08c16fe9f12f2faf12b287b77b5e7f712a717f1db072f36d4eb1255ff371e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.11.0.tgz"
+      },
+      "5.10.5": {
+        "digest": "2f92cbb9842bf7230c09f36e56ee7d79bc4e8c46f477244c52c22b3916bee3dd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.10.5.tgz"
+      },
+      "5.10.4": {
+        "digest": "ca95d45b4a1f3596146a95d930957be3f65d33d0361e4b57280bd46c56e97960",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.10.4.tgz"
+      },
+      "5.10.3": {
+        "digest": "3efdc89a07c74b3458dcbc14be97b8e913b36ec1e9168aad5d2d17db85342860",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.10.3.tgz"
+      },
+      "5.10.2": {
+        "digest": "ed0c7fc3f6d45174084922129ed3e7e68d656362f1bb8ab3bdbb80b1d44691fc",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.10.2.tgz"
+      },
+      "5.10.0": {
+        "digest": "33867831128712fa3744abc96c158974432010c50b810e32a63d1c7e546f0d0a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.10.0.tgz"
+      },
+      "5.8.1": {
+        "digest": "39b4270bae20f2ab5e4cab443dcb10f09674a2a0162f15ae4fd3e95e76f2066a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.8.1.tgz"
+      },
+      "5.7.1": {
+        "digest": "1ac7260e7b19f4553ef65b76aa3338f22ebc49c2e86dce77ba389a3d1fadfaaf",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.7.1.tgz"
+      },
+      "5.6.2": {
+        "digest": "289926afb90b358a2497d514984757eb5b8871e8c5e4e0041dce9729dc27d7a9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.6.2.tgz"
+      },
+      "5.6.0": {
+        "digest": "27d66f8e66b5a76187440c98f2de7508bb329fd6978adcd6f31c20b788ce983f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.6.0.tgz"
+      },
+      "5.5.0": {
+        "digest": "0068d1facb12cc957f499ba9b87227fd0419bf031d90666bfeec75b9d566411e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.5.0.tgz"
+      },
+      "5.2.3": {
+        "digest": "9a56de3979aec4d494c91cd16644bb25b0bcb96db95c227c4b6320161be30a41",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.2.3.tgz"
+      },
+      "5.2.2": {
+        "digest": "8404d36b6ae62526a0220d18e233dd92b08a0ef88dc5c1a6b061df79700c3c7c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.2.2.tgz"
+      },
+      "5.2.1": {
+        "digest": "36f303dcb3e49c6a427f3b5255a8554ec8ef75f946337f0d62bea90bddfc6ff1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.2.1.tgz"
+      },
+      "5.2.0": {
+        "digest": "6e2143ae8a835ca04a146ac4beb28f86e88b9cfee9675096986da5691c97a353",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.2.0.tgz"
+      },
+      "5.1.0": {
+        "digest": "9a19138162655612018451b080f206dfabf23b3e30ab6060a1fe704e9cc38602",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.1.0.tgz"
+      },
+      "5.0.0": {
+        "digest": "84f49097fdc46b95984e50b306df0f400c9cdd8d925dfb7344e4a9160dfa02e4",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-5.0.0.tgz"
+      },
+      "4.12.0": {
+        "digest": "26daf6284eaa4159ea6aa5dc577de1e03e2742699fdf61b00986b4e66d0a045b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.12.0.tgz"
+      },
+      "4.11.1": {
+        "digest": "723674efb998c6b2fa5bba1e6312951c3fa79f1df3663bf74174e50eb171d963",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.11.1.tgz"
+      },
+      "4.11.0": {
+        "digest": "d7d9ead70ad4b74ef30d2e3ffb71dee916264b5d3f68ca5e257fb9117f4c4e93",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.11.0.tgz"
+      },
+      "4.9.0": {
+        "digest": "06313dc2e415330c9df1f0adc78303623c5b6d2f724634f00ed47875055d33f5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.9.0.tgz"
+      },
+      "4.8.1": {
+        "digest": "be9ef13af3025ad56b00edf1a3e741853cac6f1ac13d99b15ef62450943d0da3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.8.1.tgz"
+      },
+      "4.8.0": {
+        "digest": "331854bdc1fbaa9ba3b95aff5e40400851d29ac792ca6697c515f327fcf366e5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.8.0.tgz"
+      },
+      "4.7.1": {
+        "digest": "e96344f43eff536826efeef9338fc2bafdde15cd72cdbee3c502d83034c2f39a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.7.1.tgz"
+      },
+      "4.7.0": {
+        "digest": "bca7efb160246973b335cc2d3a4397cbc764a2fbe36f2bac703b67101123d411",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.7.0.tgz"
+      },
+      "4.6.0": {
+        "digest": "5689fc17bacf26dfe1ab3bc292354839d5a75e239a60b45bd6aae2ef81ad7c10",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.6.0.tgz"
+      },
+      "4.5.1": {
+        "digest": "16f4e2ccf08d58b037fe2d598e5f473629ded955338129f06b00232e91fc901a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.5.1.tgz"
+      },
+      "4.5.0": {
+        "digest": "e58e35009602e542ccc68d08e8a36e6b3e4796522624cfed8e2cf30f03c51453",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.5.0.tgz"
+      },
+      "4.4.2": {
+        "digest": "926e57f8bba6c40db484ed11dc5eedd8d90486b6f5358b5e827f5e577fb992b0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.4.2.tgz"
+      },
+      "4.4.1": {
+        "digest": "1b75670a90f353d2b86ea391dc37f73bcffa78ea3751bd6654eb0fd44a923d3a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.4.1.tgz"
+      },
+      "4.4.0": {
+        "digest": "755811c1fe8fe9f5aacac725afbd8cd43f13380ac8a500d74e730d7001dd5d5d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.4.0.tgz"
+      },
+      "4.3.0": {
+        "digest": "d79faa4bfebfb21c36677452809304d6de5516fa72d485f678b4648af83407fc",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.3.0.tgz"
+      },
+      "4.2.0": {
+        "digest": "50c09e993fc52f324bddb8b338fde31942cd4513fc6fe03c1ea4680e97e8d4b7",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.2.0.tgz"
+      },
+      "4.1.0": {
+        "digest": "5795d50ae23a610266e77c0ad3e7435c8ef8a95d6e2dd5eb0ead40021f430715",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.1.0.tgz"
+      },
+      "4.0.2": {
+        "digest": "44e15c7262a5aee4f597878b1a0dce4058a22b4a74efe9205fbc937621c40792",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.0.2.tgz"
+      },
+      "4.0.1": {
+        "digest": "1bd508b468d3caedb83b1d3522f49a7522ff5c6eabf177e0d41e402cdf0c6939",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.0.1.tgz"
+      },
+      "4.0.0": {
+        "digest": "ea2f185fa51f6cd9536ecc378b904d9ae69a8436b504573faed997daf91250fe",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-4.0.0.tgz"
+      },
+      "3.361.1": {
+        "digest": "975c9e879d1868cdca3596e79c65f7245a83e30db257ed98efcb59bdf29dbcf3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.361.1.tgz"
+      },
+      "3.361.0": {
+        "digest": "e648b484b720597690c4bc5fc658c5c9ffd8a80ed43acf6a74be27d34dc43d37",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.361.0.tgz"
+      },
+      "3.360.0": {
+        "digest": "5cc74b448cecfe8e5d682ef78512c590be56a2aaa5e5812ec3978fe4ab019895",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.360.0.tgz"
+      },
+      "3.359.0": {
+        "digest": "2a48ef77b7704d25d7ae263832f8620300c73c85340e335f9f393288697b4b61",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.359.0.tgz"
+      },
+      "3.358.1": {
+        "digest": "5111138d24f1ab8007d2e28a63b5895b24d01f5618e5d3ff4ced4ed455dc329d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.358.1.tgz"
+      },
+      "3.358.0": {
+        "digest": "b873359c9818588d7a8526b05a56479f297f0b1d8dc2341400467ceadef4f5d2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.358.0.tgz"
+      },
+      "3.357.3": {
+        "digest": "7dac3e0f2768a6d12ece6268c00086c7e3824fd23de34b61865f3187c5d85c3b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.357.3.tgz"
+      },
+      "3.357.0": {
+        "digest": "34142d5590f55af302bbfb8e8c6a3ab6e1565630e23772ca5a0cff539c5b7a36",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.357.0.tgz"
+      },
+      "3.356.2": {
+        "digest": "8c31804ff3e7db423f38d57421157d43c978f7fa80b5af4b8eed1ecaa2e0f2df",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.356.2.tgz"
+      },
+      "3.356.0": {
+        "digest": "3ea7b0668cf7661de99a123ce23153d5aabcdcfb4694b67fb8cee03734370488",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.356.0.tgz"
+      },
+      "3.355.1": {
+        "digest": "e039b3eba584214314744b5c9fda9a3397eae837182fa4e93620c9e4f0a081af",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.355.1.tgz"
+      },
+      "3.355.0": {
+        "digest": "b6c43e06eb8586e53aba7bb865649a235eebb99bfcbaa211d7d6f4777dd946b3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.355.0.tgz"
+      },
+      "3.354.2": {
+        "digest": "fb38e0eff0a6036843ebbcad4eb0b79f425a1ba2092014d92f41dfe36a7b5a53",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.354.2.tgz"
+      },
+      "3.354.1": {
+        "digest": "5bf4b809c874641e0d1a21557674bcca802d7136c115563d12cf2d874c66f5c5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.354.1.tgz"
+      },
+      "3.354.0": {
+        "digest": "a886ed45a20bc7a74dc56a7cea1094faf68f7febe84a82e8cc48b304b10e0521",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.354.0.tgz"
+      },
+      "3.352.0": {
+        "digest": "0230520df70b634d325a3e325041b02a514555806c32036aee362e03ab4c03ab",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.352.0.tgz"
+      },
+      "3.350.0": {
+        "digest": "0bc7783f12c08b681b79916b777e5a6970c0799bd6253023e5b7abac5006f703",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.350.0.tgz"
+      },
+      "3.349.2": {
+        "digest": "29262f86ebcab953b94035efac743778ca284c158aaafd59b6c4e8f7796f07bd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.349.2.tgz"
+      },
+      "3.349.1": {
+        "digest": "feae1166bc760921e18f778bb3ebbddd5e23813c6fb4632c6fec6e36376acdc2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.349.1.tgz"
+      },
+      "3.348.1": {
+        "digest": "226214ddbcdbeef935d2a5d2194fb0c9712c64c631c6a900ea816beec2741077",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.348.1.tgz"
+      },
+      "3.348.0": {
+        "digest": "7429809350b20593050466b1d352d45546d0b08a744a66324096bed9e46eff50",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.348.0.tgz"
+      },
+      "3.345.0": {
+        "digest": "c43712aeebf3f31627679bba671188548c072c88d8d12afca19af54e8511abce",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.345.0.tgz"
+      },
+      "3.344.4": {
+        "digest": "be9da1646af49ae6ae47c83e67749c851ab3d1b899e4d20c1f28f57916151be3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.344.4.tgz"
+      },
+      "3.344.3": {
+        "digest": "3a3284fae8c5a6149b183f10f0c5fcc03742810fe64463059d38f3d0c77b57c4",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.344.3.tgz"
+      },
+      "3.344.2": {
+        "digest": "b9bd544e4ad0428dcf0ac85116ce071b7bb2a9a781bdb25d3f94dc183168ab13",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.344.2.tgz"
+      },
+      "3.344.1": {
+        "digest": "d83234b5a238a2375bb288314b5b37e9c45f38f4d8d3d40d526b8e155dda85b8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.344.1.tgz"
+      },
+      "3.344.0": {
+        "digest": "5d5d6ef013485af516d83a491914983951a4f48f8a43003ab98e6dee0e3dc010",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.344.0.tgz"
+      },
+      "3.343.0": {
+        "digest": "45f55d9ef34a69d2fe60bf1c9f8c99c3b884ae9ff9e3c45fc036dc95fc2969b9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.343.0.tgz"
+      },
+      "3.342.0": {
+        "digest": "739d8cb85150af9ecb0f25a42d9a35e90982ecd26ddd5ebe73831e32e7942628",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.342.0.tgz"
+      },
+      "3.341.0": {
+        "digest": "6bd83397776de857df7e9ae4decf58a088f1b054f5222a515fd6ea4a81104524",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.341.0.tgz"
+      },
+      "3.340.2": {
+        "digest": "9f11dc084e3faad683ca69bbdb9e5b8cb9914e8116af2748d57272f93b51d179",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.340.2.tgz"
+      },
+      "3.340.1": {
+        "digest": "846e798795489f73d0474b4a2cd29b099b277a82e2f4c51354e1ad10579895ea",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.340.1.tgz"
+      },
+      "3.340.0": {
+        "digest": "88b527eefebdcba788f7b3609c888977a88150a25ffd85d459e782a2fe153f93",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.340.0.tgz"
+      },
+      "3.339.2": {
+        "digest": "01cdd616b161a8791ca7a2b2f00c289d8f5e48198e6344fb34555ea75176249e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.339.2.tgz"
+      },
+      "3.339.1": {
+        "digest": "4b19a0883ee745928e9415fe25e9214baf301445fae3b0ab469412dc3d13a1d9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.339.1.tgz"
+      },
+      "3.339.0": {
+        "digest": "d2e0b8db9ba104f49ec65131575426e28b2c918a6909536d242e042df4bd00f5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.339.0.tgz"
+      },
+      "3.338.1": {
+        "digest": "34531295a6563194e5a3cd477755834391140b8dcbbd685ba390994833ecf5ab",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.338.1.tgz"
+      },
+      "3.338.0": {
+        "digest": "0f563a84e7cd818a32d4c99efa0a7ebd49fa4c9d844c52141430f69a823a54a7",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.338.0.tgz"
+      },
+      "3.337.1": {
+        "digest": "4e09b3deffecc5aa118ec52d5de2ed41568e9e7efe4b89e0a0498f6d6440b8b6",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.337.1.tgz"
+      },
+      "3.336.0": {
+        "digest": "f6d09b0b800c653fb01c529910ded96e995c05a67b577ecba9f6cb18dc086a5d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.336.0.tgz"
+      },
+      "3.335.0": {
+        "digest": "56a4fb3cd1cc68ce9948d5825cd07fd687a39f93375498200c61ceb517ff419c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.335.0.tgz"
+      },
+      "3.333.0": {
+        "digest": "17ade24a99dbcb364f56f45309b88f53eafed770baf85bae7c118bb309d7b410",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.333.0.tgz"
+      },
+      "3.332.0": {
+        "digest": "5c60266b96230c4df2f8c0644cc2f93f113f13e3d8c7fc241fbc5b4f6c35d3c7",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.332.0.tgz"
+      },
+      "3.331.0": {
+        "digest": "eeef8ca34636c43e3e4261ae6d5ce0c1d1c314874d1a0c94267d84381d56f8f8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.331.0.tgz"
+      },
+      "3.330.3": {
+        "digest": "8ac11914775109b7875376981d109569583a6887ca31460d2e8dfae45f5050e3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.330.3.tgz"
+      },
+      "3.330.2": {
+        "digest": "e7729798cc77bc94d85991e9952b71603caed4ee56d64f3a8e988ce8ccce6c92",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.330.2.tgz"
+      },
+      "3.330.0": {
+        "digest": "c4e842be8c68b3d58413841e8c843b130e489c2d3afab8981cc1b69b8c4155da",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.330.0.tgz"
+      },
+      "3.329.1": {
+        "digest": "06254378814669b10d1d969e2050a457346bacfa429abd619caf809d22ff5cd8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.329.1.tgz"
+      },
+      "3.329.0": {
+        "digest": "915fc09c95a65f44303be116869b72b27b7761272c5aefb04577d7f61f762891",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.329.0.tgz"
+      },
+      "3.328.1": {
+        "digest": "d61a6f11624cc3d813aecb4a5442d7174448705b4dddfa3c3f5054cca85d9f68",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.328.1.tgz"
+      },
+      "3.328.0": {
+        "digest": "f8acc784bf3cb985a95f718e8175c0a7d329300bd1f3d35d629367486db2cbd9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.328.0.tgz"
+      },
+      "3.327.0": {
+        "digest": "8e602d28555ad2a8ea275a315fcd078f1b08cab19e3791f8e5581084fd0020f2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.327.0.tgz"
+      },
+      "3.326.0": {
+        "digest": "ef974df8f6065e8875343fde35dc8d3bb7fcba809dd1bf470bc6f3e3b84e8c99",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.326.0.tgz"
+      },
+      "3.325.1": {
+        "digest": "3e6718918264af7b6075b65359387d54a0527afb5d05f9b98370ab3cd080f379",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.325.1.tgz"
+      },
+      "3.325.0": {
+        "digest": "9dc4801235bf4f5de65eb867bcc2fcf36ac0337023514e8ce6cc7f8a5fb57143",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.325.0.tgz"
+      },
+      "3.324.2": {
+        "digest": "da8e3d9a6ea83b7de67a08e8e9e7545a52e0c9f7a067b9f5522018b02bedae1a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.324.2.tgz"
+      },
+      "3.324.1": {
+        "digest": "374fa64b1662f591249cabcbc50fa375ecd777a091723620e0f8a31f5338a364",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.324.1.tgz"
+      },
+      "3.324.0": {
+        "digest": "28a83d64d8adf680620e047e4bd8fe5d21c58da55de8f630463ed900e24ff770",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.324.0.tgz"
+      },
+      "3.323.0": {
+        "digest": "585f4cb712c98b1a03fee27ee21281d4c46d57edc5a8d3a45b9214890b1ce861",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.323.0.tgz"
+      },
+      "3.322.4": {
+        "digest": "9098a992ae08e75e7740532451268a5bc4c990366822afeb2b61b7f18de86dde",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.322.4.tgz"
+      },
+      "3.322.3": {
+        "digest": "e4a897bd6f9eb019b8e07744f5b922eb8c1c9079cf439681e3054e3388ea2b94",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.322.3.tgz"
+      },
+      "3.322.2": {
+        "digest": "335b8a87e5bbf6fa321a2276cb7fa9108627be03076125b38fa619ae70172690",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.322.2.tgz"
+      },
+      "3.322.0": {
+        "digest": "a32a156fa9d9e2c9169afca9d0d1c98c7258df26ceb0ed390a9270da9c316255",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.322.0.tgz"
+      },
+      "3.321.0": {
+        "digest": "2b31a235b4b8fae90d711e27eeb589259e30d3e8b2bb783ee36b155707553826",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.321.0.tgz"
+      },
+      "3.320.1": {
+        "digest": "33c289a93877b645e9b662bd2c713a5e4f11b98420845cf53f2ca3dc5f49b729",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.320.1.tgz"
+      },
+      "3.320.0": {
+        "digest": "344b58c1b865c593ba3a018a994932932da302a5ac6110d7aaccc74cf3ab6403",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.320.0.tgz"
+      },
+      "3.319.0": {
+        "digest": "9ae8d191f598f8bece51bee844d5413e87ac95564efa7fc4949617b94772b6ba",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.319.0.tgz"
+      },
+      "3.318.1": {
+        "digest": "d1bbe25d8bd8ed3571a03e140f611459db40b62cb072e572d08b8a64f4925497",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.318.1.tgz"
+      },
+      "3.318.0": {
+        "digest": "dabfb3adcb30e0d2aaf5568006c8789522dd70017d13c34ab5a5262c207837f8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.318.0.tgz"
+      },
+      "3.317.2": {
+        "digest": "e73b510609b714fecb38ff4aa061935425a2df0aea6e1561daaa3c5e6bfb1282",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.317.2.tgz"
+      },
+      "3.317.1": {
+        "digest": "697bf67e224bf5b7f91995124cbe17d630ac7a3432ffb0466865b986cadf0615",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.317.1.tgz"
+      },
+      "3.317.0": {
+        "digest": "4d47c777990d7f7dac9c55b38353323ad960010c7dd3a282b509ed18bbe171b7",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.317.0.tgz"
+      },
+      "3.316.0": {
+        "digest": "00ff0cca4a6e132d68a6c4a9b848ad527648bdeef17dc5074f84d316682e7ad7",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.316.0.tgz"
+      },
+      "3.315.2": {
+        "digest": "f17593a0e1be34641716dbcfae3dc5b8b978e18e3e6897ad62d3e97e5e4cc240",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.315.2.tgz"
+      },
+      "3.315.0": {
+        "digest": "abdfc750d8c4082f3ff476d497eea5fe4e790cb1482231cc9f247d3fa8bce570",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.315.0.tgz"
+      },
+      "3.314.0": {
+        "digest": "5526c3e2d37668d3bad1d2f112a548189b1f7e673973b1abdbbe29a142534e55",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.314.0.tgz"
+      },
+      "3.312.4": {
+        "digest": "4a59231e5baad157883ce7c471a8a916d2fca4da8cf54a0ac8d20d09631a726f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.312.4.tgz"
+      },
+      "3.312.3": {
+        "digest": "d11f3de9ae9212c9dfe5858d2a8465db506f02a5949507de778cdcbad6eb6431",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.312.3.tgz"
+      },
+      "3.312.2": {
+        "digest": "9896a166c35aad7a560fe97715b71abf519b7ad4000ac4b22b9cb4573cdb0a53",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.312.2.tgz"
+      },
+      "3.312.0": {
+        "digest": "b37cc4557c66a12fcd5256b2ad3fc9454ea787b8f0b00b1326ad7e3829eac944",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.312.0.tgz"
+      },
+      "3.311.0": {
+        "digest": "ddbcd24dc9dc54b8626b4fc8135b5222b21b6492e5d54f90f3566bb04a7846c6",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.311.0.tgz"
+      },
+      "3.310.0": {
+        "digest": "fce2e066b3f27f776fb9573e073c59c086546f1f1d5b24b2162fd0ce7fd6270b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.310.0.tgz"
+      },
+      "3.309.2": {
+        "digest": "1d2d685ef48f973a99625440d8a7843169fd3e92d9d64b64a85798ae6e0a956c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.309.2.tgz"
+      },
+      "3.309.1": {
+        "digest": "ac02e4a441765ef5ffb777fbb13034e758131a214545bdb38ffda4bb30f39083",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.309.1.tgz"
+      },
+      "3.308.1": {
+        "digest": "0958aeaad44a12965ee9712112251c0b5155045d28471c72c78546f28e6d1a5d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.308.1.tgz"
+      },
+      "3.308.0": {
+        "digest": "1509367f16ec41447375a83b48cd89ca68fcdcd3f8d79b7e43c14fc3d33db43d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.308.0.tgz"
+      },
+      "3.307.4": {
+        "digest": "ba8ee2d50f74f848fe63a21db97bfb3c67857edce11315ba6f4e6eef00a8622f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.307.4.tgz"
+      },
+      "3.307.3": {
+        "digest": "a66de82bbe99f1e27c347293284e165893aae2b781c3bd67ea66522887623b05",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.307.3.tgz"
+      },
+      "3.307.0": {
+        "digest": "06c2df1ec31d775a76c63a00347656a878baf29a589029d0f3894acb13fd7c12",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.307.0.tgz"
+      },
+      "3.306.0": {
+        "digest": "ede48bcd936189f201ce7e21c83fb902c00cb39d2e3889f3f6f2e553e1141901",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.306.0.tgz"
+      },
+      "3.305.0": {
+        "digest": "6aadc20e64b728abeb6348f742c183997ea9f86594a23420021b9bc37206b7ed",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.305.0.tgz"
+      },
+      "3.304.0": {
+        "digest": "7a55ab3b68588d399bf5ef167d797829eef3c7647af2cdc7c4ca6be1b036cebf",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.304.0.tgz"
+      },
+      "3.303.0": {
+        "digest": "818ea8e28674889c381eefee871e212dc5e39c71976c3b3fd6f4eb7078ae001d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.303.0.tgz"
+      },
+      "3.302.0": {
+        "digest": "e528e1119bebccf654e9e6f0c1ad2ed7b5cc66f3e25e02df9ac41b313f781e00",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.302.0.tgz"
+      },
+      "3.301.0": {
+        "digest": "4b0a83671882348cb239bd959a2ca08e14077ee5223efba83a1db9401f4f3e6b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.301.0.tgz"
+      },
+      "3.300.0": {
+        "digest": "cab05386b63d354a1fe953cb2b4501c0a9e94977fdbd80fe76653a168c3f3b32",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.300.0.tgz"
+      },
+      "3.299.0": {
+        "digest": "c9448ae5f94e5358cc493aac56e2d498832ee46d5adcf360a6af32016b4d38b0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.299.0.tgz"
+      },
+      "3.298.0": {
+        "digest": "14b2863f2ddabb43b78932f81042d88e60563198c943ee7ea6786a6fff73443f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.298.0.tgz"
+      },
+      "3.297.0": {
+        "digest": "b2afa23f2237b7fd4564a55fbf8b339008c44c3d0a32b8661542a935b2bcf3fb",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.297.0.tgz"
+      },
+      "3.296.0": {
+        "digest": "98b3748a2bfef70e4d14d77baa66651c78718611b9439c9b6eb32dcb0f3afd34",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.296.0.tgz"
+      },
+      "3.295.0": {
+        "digest": "4f4b9c2ffffb59151fb7b24702655e372ff661f5731c60a7a454a8ed7a42ee7d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.295.0.tgz"
+      },
+      "3.294.0": {
+        "digest": "437fe0d5ef392a13f986bf4d5af0da933ab5ebd5c7c7f6f1f187773fb7068a82",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.294.0.tgz"
+      },
+      "3.293.0": {
+        "digest": "2e4b89cf143ab9d93e510e6f294a3513e654e03803bb631fe7391aae48cd6254",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.293.0.tgz"
+      },
+      "3.292.1": {
+        "digest": "bf6bc18088e81a7bd4965061642e7b0e8e269c7584ec4c0feb948677bdd3c7c5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.292.1.tgz"
+      },
+      "3.291.0": {
+        "digest": "888ad25e8e4c98cae399eceb3f221f016e495c4707d9af311bee75ab242b44c5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.291.0.tgz"
+      },
+      "3.290.0": {
+        "digest": "371b6d72ecf62703059f668d964f80414cff005c1298fa8c7471ae7dc95f803a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.290.0.tgz"
+      },
+      "3.289.0": {
+        "digest": "e57be9ef1b8400fc5e7fcdd0e665240fae9d60ccca6d3dcd1bdd6908b63ac2b5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.289.0.tgz"
+      },
+      "3.288.0": {
+        "digest": "29ee51818706073d97cca9c4e125186863a0064e0308c1820abe670fe9a8e939",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.288.0.tgz"
+      },
+      "3.287.0": {
+        "digest": "856cc3c11238a867514a0f8b6cea7d47aece182cac07610991c0a9ff6dadee71",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.287.0.tgz"
+      },
+      "3.286.0": {
+        "digest": "7781286347ec9b6d92f9ebee33fd97238dd6236cf44498947dbbb15c39b1ae04",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.286.0.tgz"
+      },
+      "3.285.0": {
+        "digest": "26d758d3a8014dbd3116985d2cbf9186e0989e703d5364f9be3ea11b29957b78",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.285.0.tgz"
+      },
+      "3.284.0": {
+        "digest": "b4f037ee432ac7f0d8ee78395d1bf286891d7de981548ab20942d2d2e6cbe115",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.284.0.tgz"
+      },
+      "3.283.0": {
+        "digest": "fc5ad785722707a30aef87cdfcba0836684dd95dc396e2cb5cca08e1207cf04a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.283.0.tgz"
+      },
+      "3.282.0": {
+        "digest": "0fb7b3922cbba5a15857ae97665ea483cf868d266acccfd0d8da7291a450c039",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.282.0.tgz"
+      },
+      "3.281.0": {
+        "digest": "976db906305f8dda668257b9d80693f0c4fee5adf9de98aaf0646737bc3e9a2b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.281.0.tgz"
+      },
+      "3.280.0": {
+        "digest": "6add286638fedae6462d1a0331301d81d43f1dd337410bf4ac73d97e45ab62bd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.280.0.tgz"
+      },
+      "3.279.0": {
+        "digest": "e7533cd2b9292e6319171e306a1f9b8035ec8d1fddbf8dc668efc5bf9b3bf6ff",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.279.0.tgz"
+      },
+      "3.278.0": {
+        "digest": "bb926bd161dd82b21fc3ed8551e9e181de5147849a2d4ceeceeaf188442a729a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.278.0.tgz"
+      },
+      "3.277.0": {
+        "digest": "26901b78c2339a256be30412aad7d1a267b093dd6fa2ffc26720e5c01c3e6f44",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.277.0.tgz"
+      },
+      "3.276.0": {
+        "digest": "4a74fd6f61043bd53387d2a4de8d3326292d199086cdf75771ad2ed48392487e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.276.0.tgz"
+      },
+      "3.275.0": {
+        "digest": "ffd4c49987bb2693bcfcdf63548ba7d722157e862c70154a6782d74dfa5b44d0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.275.0.tgz"
+      },
+      "3.274.0": {
+        "digest": "77e60829039ff7d75d5927bad9c01f7871b1580ad654a3bacd745bb6427de3a8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.274.0.tgz"
+      },
+      "3.273.0": {
+        "digest": "5a31a8057512e94fa32461c0814caf1fd6fcb75c0c2d2a9d87893360ed3d98d0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.273.0.tgz"
+      },
+      "3.272.0": {
+        "digest": "8d994770604ed7597dde7faa4dbf00cabcf8b49957cf7fc2c2198fa4c78b45de",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.272.0.tgz"
+      },
+      "3.271.0": {
+        "digest": "b5de75f494857b1847f383ee71d800f663a8a64d7a15f9bc40cdaf97accda17d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.271.0.tgz"
+      },
+      "3.270.0": {
+        "digest": "558b7b1c5c0b51ec8ab44e7f9df8e7f62f1f83aaa4b5ee3efda924133e7a7a1b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.270.0.tgz"
+      },
+      "3.269.0": {
+        "digest": "bf28774c9057276e075be23a4c85ff1bfc8c907c9a3400a4464bdd199f20587b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.269.0.tgz"
+      },
+      "3.268.0": {
+        "digest": "9411c8bba324c06b38e915527a82e0c7668c666a38378a45ed61603e995479ea",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.268.0.tgz"
+      },
+      "3.267.0": {
+        "digest": "65ad965dbff6d819e1d547e90f2418e9b460d6c5557f7f69c8f566cd3541bb5f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.267.0.tgz"
+      },
+      "3.266.0": {
+        "digest": "10ddd9e92a1ec0ababee5687f1a17793f6d995b4e4c7bf78b5584619fe23aaf5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.266.0.tgz"
+      },
+      "3.265.0": {
+        "digest": "49256516cc33863ae3108ee6d241ef19b75ac18fee8b9a385b95a060ad38eede",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.265.0.tgz"
+      },
+      "3.264.0": {
+        "digest": "97288bb53755e573c0a1e1131eba39deb200c08dc2e83cd19055e82188c6808c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.264.0.tgz"
+      },
+      "3.263.0": {
+        "digest": "9ebe10aaf644fce9059fff81fedb22380be17721a9c51a680bb6bdd3d29c26bc",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.263.0.tgz"
+      },
+      "3.262.0": {
+        "digest": "6978046667ff09c1804133935dabd4f22e2294dd217ad238f62aa0ad85aa5a7f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.262.0.tgz"
+      },
+      "3.260.0": {
+        "digest": "ea77557870a242c740eb2c60932cf7e28af7a727502723db077d23ab3ba0a3b6",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.260.0.tgz"
+      },
+      "3.257.0": {
+        "digest": "12fa193a48d2290664dbe0dbef00704f945e71fb6ce3c320fbf65775745b3018",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.257.0.tgz"
+      },
+      "3.255.0": {
+        "digest": "240153a2b4d62ee3ed6fc8b7f1f8fb2d7302109712f8f07c745669f29c1c13e6",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.255.0.tgz"
+      },
+      "3.254.0": {
+        "digest": "908bcb70d2c3e3348574a1059e1d2e5a5afd70d9e34720d2eb181ed5baa57aa8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.254.0.tgz"
+      },
+      "3.253.0": {
+        "digest": "753fd31c9b9aa9535787959de82a3e83dac431c0068da05b05e8786adc8d003d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.253.0.tgz"
+      },
+      "3.252.0": {
+        "digest": "22613f3083a5e0579ead36e1d336cc4d7398ab866b3f16e148d72b626d46bd69",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.252.0.tgz"
+      },
+      "3.251.0": {
+        "digest": "1620ca164cc080a12a2a85e78cb5e45f28f753a004926f554fc69469b2c6c585",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.251.0.tgz"
+      },
+      "3.250.0": {
+        "digest": "26a85ec96f426f0118d4d694095421d72f20ae21127ee837678a9f948dea698b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.250.0.tgz"
+      },
+      "3.249.0": {
+        "digest": "4bdf0e31b61b92b5c1d4851e5400392cb55fdcd25d775c505258740e0b075651",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.249.0.tgz"
+      },
+      "3.248.0": {
+        "digest": "c9f265a05923af66b8cba44c709dd17d84f7852de7bd5b0f07e107c23ea1ff5c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.248.0.tgz"
+      },
+      "3.247.0": {
+        "digest": "585e96e5280547cba1183303ef35c933f1801100d01bcb125e2afcbe656749f8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.247.0.tgz"
+      },
+      "3.246.0": {
+        "digest": "02f26f9195d3421625e61e95aa8c05661d3a8d41f83903c16f755f34e98d6ca5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.246.0.tgz"
+      },
+      "3.245.0": {
+        "digest": "280fc96afa3878bc394aa6a8d7d3c3bcc99f3c4b6cbc44c55dd5e3c28a7ccddc",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.245.0.tgz"
+      },
+      "3.244.0": {
+        "digest": "344b5a9188810de9e4736c65074d11cb3f63ae47d168825e062ba0b40b4c0fd9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.244.0.tgz"
+      },
+      "3.242.0": {
+        "digest": "c6e373d9ccd08b71466c0b2f440ee66e5d5f194910fc6beb93b8eaea4d8c272f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.242.0.tgz"
+      },
+      "3.241.0": {
+        "digest": "4286b8e701e830e41450c9d836bbd246d40a9a4f4cd31c19b59af4e6d62bca96",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.241.0.tgz"
+      },
+      "3.240.0": {
+        "digest": "b2ab54f2f95a52d2934cba7550e802a2833d442b911f32d1ad77198b8d93ad89",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.240.0.tgz"
+      },
+      "3.239.0": {
+        "digest": "e17902499a0654526757ab96fa83f5a32d8bec8f51c09020fa3828fc264614ad",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.239.0.tgz"
+      },
+      "3.237.0": {
+        "digest": "4d5f02ea4816876ef52cca63ecb113ea7f5758831a723cfee90c605e3f4e65cd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.237.0.tgz"
+      },
+      "3.236.0": {
+        "digest": "5f062b29daa57c232f720a17b742b4adf1e1e29e99e324c7135f07bd664a2da0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.236.0.tgz"
+      },
+      "3.235.0": {
+        "digest": "b4c0edbcfe377761c010bbd24533d9a0330d17aca41328f428f5d7fbaec9bc48",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.235.0.tgz"
+      },
+      "3.234.0": {
+        "digest": "76c7272e8d538a436b8c228c5fd091e8786acb9027c2376658f5b22bb1981d3a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.234.0.tgz"
+      },
+      "3.233.0": {
+        "digest": "e15662ee42fcfed319b71c61028099aa9b2e0d62f69f94870bd3929d2f29e0b5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.233.0.tgz"
+      },
+      "3.232.0": {
+        "digest": "bbdb17bc88f83dbb4dc9e9f9e0ad66bc1586b2407cf3683a2305ff5c6ec28fd7",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.232.0.tgz"
+      },
+      "3.231.0": {
+        "digest": "132f040b889ae66d08561b1c72a19fd375cc536c73cec21281a3179ee15425a0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.231.0.tgz"
+      },
+      "3.230.0": {
+        "digest": "3b7bc8fc3ba07aa5588091c2b23bb244b9010583bd89ea5261f3b1a286e9d4e0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.230.0.tgz"
+      },
+      "3.229.0": {
+        "digest": "93e6ef22a689cdc39db5c25f47699d410e8f416873b7938b4dc96bc9d1c0acfe",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.229.0.tgz"
+      },
+      "3.228.0": {
+        "digest": "ccfbd870c314c6a09249d63c4853af331c1b8ecc7858356e8aaec8af301b30fb",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.228.0.tgz"
+      },
+      "3.227.0": {
+        "digest": "c5ca3994dcc6c8b70b05c86648f4be7ecb425eba947988234e9cdb706a78b0a2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.227.0.tgz"
+      },
+      "3.226.0": {
+        "digest": "03877c701fbc8ca82b636dce8a9c34158f821c03181e903e416e5eeba7dfb79f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.226.0.tgz"
+      },
+      "3.225.0": {
+        "digest": "d6bdc29e9ba70c5814405e312749a54bb6faebb343840505a0f3be0d4d7fa0c4",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.225.0.tgz"
+      },
+      "3.224.0": {
+        "digest": "b3c4c07a524781ae44d0c78eadbf914c8d779f97a8093cfd1e7008f5caad91bf",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.224.0.tgz"
+      },
+      "3.223.0": {
+        "digest": "6a15bc54b031bca8341baac1de0ad43ba0c29da6fb1f47eecc5c25b30fbf739f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.223.0.tgz"
+      },
+      "3.222.0": {
+        "digest": "b2dc1e20a843ec5ffe33e217cc1bd3c86da439887d65829fc3f762d3c1352dc1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.222.0.tgz"
+      },
+      "3.220.0": {
+        "digest": "7a8a0104a56f2daf6cd05e91ff6faa05039464a3b3804873f17cc252c0eb2a98",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.220.0.tgz"
+      },
+      "3.218.0": {
+        "digest": "11096b2b7edbf4ba67faab904b8483a88339b7b096dfa3e098ad22412b913819",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.218.0.tgz"
+      },
+      "3.217.0": {
+        "digest": "645da0eb973df044b3f151f3a7905ef382a4cda7683b3fb6b38ec874e394e38f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.217.0.tgz"
+      },
+      "3.216.0": {
+        "digest": "f32acaee005d77f743a3a784a45c81ac5fafa73799576e35b796715553a49aa3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.216.0.tgz"
+      },
+      "3.215.0": {
+        "digest": "2e87aeebc7edb25a8aeb4caf9d7ee3bedacaa30ab536ab428ddb65ec4cb60bdf",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.215.0.tgz"
+      },
+      "3.214.0": {
+        "digest": "769a92537a332ef8dca116927fd30df9a99873b81ae9d0a8b0abec42b408a906",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.214.0.tgz"
+      },
+      "3.213.0": {
+        "digest": "d2f25549ce24ddad8fd606d1c1c55f5f913f41b7b1a9c3a6b576b74ab6f27f84",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.213.0.tgz"
+      },
+      "3.212.0": {
+        "digest": "059479f3398295503f880afa8d776fc01e34dd3da4a0ad8a1c1de2248c62139d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.212.0.tgz"
+      },
+      "3.211.0": {
+        "digest": "9916f92ea9fdec17b1151d7e3b4eedb49bf0bebb3290be7732d50fc6ba659b86",
+        "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.211.0.tgz"
+      },
       "3.210.0": {
         "digest": "97e0bfec308c9051d588b880c9daf3957eab7f5282aa8972286c6994a6a4bd5c",
         "url": "https://gitlab-charts.s3.amazonaws.com/artifact-registry-3.210.0.tgz"
@@ -77369,6 +78689,18 @@
       }
     },
     "gitlab": {
+      "10.7.0": {
+        "digest": "51858088a9172ec574fc13fcae5accad25ce19addadf832db1c2a567d9b8a275",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.7.0.tgz"
+      },
+      "10.6.5": {
+        "digest": "8453eafd052e01c5ad72323a1fc661d4ad7a8500e574d0e2ce1787f54b367c38",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.6.5.tgz"
+      },
+      "10.6.4": {
+        "digest": "233f5de76e9aa18a3f458600e51cf24dc9417c9c4ca436dad15651d1206fb72e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.6.4.tgz"
+      },
       "10.6.3": {
         "digest": "5d108c1e844255d259f970fa7a6fae036a0028458917ba42b3ee6fe3a0fb3c6a",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.6.3.tgz"
@@ -77384,6 +78716,14 @@
       "10.6.0": {
         "digest": "fd6eb91d0646ddc2c0dab3c3f93e070a6772f4092f51ae5b65a75d45f7285f1d",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.6.0.tgz"
+      },
+      "10.5.13": {
+        "digest": "6f7ed529fbd732a23654a84f420f9212e2ef7800c5d2725256afe45720056b55",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.5.13.tgz"
+      },
+      "10.5.12": {
+        "digest": "377ebb936425de5591364de1235a7ae06a0e70fd08def94cf8adaa05f7662f96",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.5.12.tgz"
       },
       "10.5.11": {
         "digest": "c8218208433a6581729966921c8ddbc0722833ca521af11959c44533beaab715",
@@ -77424,6 +78764,14 @@
       "10.5.0": {
         "digest": "9b0461fdb5b10b6a1ba108eaf54abc45391d5884473cd0d58f8579412f0d447d",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.5.0.tgz"
+      },
+      "10.4.15": {
+        "digest": "41f54965bbd5f2286304d411f07b82ca1b8778708001ea104add2e981e827389",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.4.15.tgz"
+      },
+      "10.4.14": {
+        "digest": "f6f73bab15c0f841e3fca00cede9d85cb89d33396357deef92f97f21781ac5ea",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-10.4.14.tgz"
       },
       "10.4.13": {
         "digest": "58f2853ca95b73cbf4ac3aa3838a36475ac0a9112af2bacd8ec28d730f928f2b",
@@ -81339,6 +82687,18 @@
       }
     },
     "gitlab-operator": {
+      "3.7.0": {
+        "digest": "470d22ad1385525383f75d3ea59c42c8ad1ebce8d99b59612790d24f46d6728e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-operator-3.7.0.tgz"
+      },
+      "3.6.5": {
+        "digest": "23f99931143ccece7808fe3d4d6cfbdb40bb46d596a42aa7ea02eddb426bdea2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-operator-3.6.5.tgz"
+      },
+      "3.6.4": {
+        "digest": "bf808c001c872934b67c20b47ec43c69efb0d968f5137b27c257b6d9ad7c248e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-operator-3.6.4.tgz"
+      },
       "3.6.3": {
         "digest": "ba17a708215fcb2b3278fc38e4feffaebde049893a5f2c018d277b86ff053ba5",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-operator-3.6.3.tgz"
@@ -81849,6 +83209,18 @@
       }
     },
     "gitlab-runner": {
+      "0.96.0": {
+        "digest": "e5f3aab398fcc1d8bd4b76b289e18c428b6a7f6a9fbe2d5bfa1c138b02633d0e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.96.0.tgz"
+      },
+      "0.95.3": {
+        "digest": "febaf30e4f8edeaa23e566867f76bbf0990f1e6c4526121181f305287bef01a3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.95.3.tgz"
+      },
+      "0.95.2": {
+        "digest": "228bbca9cf4a3e7ea3b143dcedbe925882aa6c68ba6a639a07d941054ff6f851",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.95.2.tgz"
+      },
       "0.95.1": {
         "digest": "1f5b635483b926514dc4690fe7af2ed241cd1119fc6422ac9d7af9943d56d573",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.95.1.tgz"
@@ -81856,6 +83228,14 @@
       "0.95.0": {
         "digest": "7407579039f4d18339e2a1d66da2f99c01c35478299e7078ba599724f933c1f8",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.95.0.tgz"
+      },
+      "0.94.6": {
+        "digest": "dfbefbf5c28cd62042f11800844c40bbf11b3cb2928dd88f24b57fb288589333",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.94.6.tgz"
+      },
+      "0.94.5": {
+        "digest": "c7394d329a2b5052e4d9ed09bdf431dc590fea12d9ff1255fae932d3c0eca718",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.94.5.tgz"
       },
       "0.94.4": {
         "digest": "a96111d8f08f0e61e4cae669d7120ffd77126bcc110290695cb195a13a77cf83",
@@ -81877,6 +83257,10 @@
         "digest": "036ae85f70db3ab552b853041968f8bb37c4a063a916be065c5d9b54c37b5fb6",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.94.0.tgz"
       },
+      "0.93.5": {
+        "digest": "5a66b38a91674c28fd9cc01a82f3f303a8776a3f30de9952707c6325eccdbe06",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.93.5.tgz"
+      },
       "0.93.4": {
         "digest": "5a92745c062eac52500be1f85440026147cfcb3709c4ffdd93bf9e7bbb40222a",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.93.4.tgz"
@@ -81892,6 +83276,10 @@
       "0.93.0": {
         "digest": "a8932d04c94724aa93e3147811696e3512df9cbaa5901818d2b3872b0f02f0a9",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.93.0.tgz"
+      },
+      "0.92.7": {
+        "digest": "fda579ec8a8623d0f88440be9f080b28ce0ffb41943ffb4cc4ae71e5e74fd2c3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.92.7.tgz"
       },
       "0.92.6": {
         "digest": "3f2dc77bbba22043d5c895b96a6e869c7d82df6e3e448195a04cc27ba92a6b89",
@@ -81912,6 +83300,10 @@
       "0.92.0": {
         "digest": "96d4ae7306b74461c846856ae3a9ba1b3b9838645728ab465d1be6928c3cab61",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.92.0.tgz"
+      },
+      "0.91.7": {
+        "digest": "bf0f55d03b3505c8e272eb9ba65f25674336e4ec33b2b7e777730cfbfb1f1357",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-runner-0.91.7.tgz"
       },
       "0.91.4": {
         "digest": "0be60a8938b02ee5bdfa93ee85acc4ababa04ad9da3c10796b45a951733887b3",
@@ -83187,6 +84579,14 @@
       }
     },
     "gitlab-zoekt": {
+      "4.2.1": {
+        "digest": "8310ccd2233a60c430e9edd9600fb8a53fe65df6908e4c22a15c4b20075e940f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-zoekt-4.2.1.tgz"
+      },
+      "4.2.0": {
+        "digest": "a1357dfcc66b295883885a82a0b31e2d239a0ed38ec34f57ba5a4215df255f67",
+        "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-zoekt-4.2.0.tgz"
+      },
       "4.1.2": {
         "digest": "af18f52f774263041be1ed933c0bb030eb733df864d390cfdc04611bc9ef1eb8",
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-zoekt-4.1.2.tgz"
@@ -83480,6 +84880,280 @@
         "url": "https://gitlab-charts.s3.amazonaws.com/gitlab-zoekt-0.1.0.tgz"
       }
     },
+    "iam-data-access": {
+      "1.187.4": {
+        "digest": "a2136c7fc0ab5e9856b48da2fc014a69c73905d8d69157cb540f73f60b84ee08",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.187.4.tgz"
+      },
+      "1.187.3": {
+        "digest": "b1c298e289d72d55782c5a0ebeaebf3828e908f13b45322f336be74a0398d6f2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.187.3.tgz"
+      },
+      "1.187.2": {
+        "digest": "8117fd2b75e4bf0613bd122cd3cc34b95a05dde0e11ae3643b2378ef46bfae1d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.187.2.tgz"
+      },
+      "1.187.1": {
+        "digest": "363983cebaba37b7ba3df1d5e4902cc7a36f601ea5e7e5b766c6698b8fe1eada",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.187.1.tgz"
+      },
+      "1.187.0": {
+        "digest": "77eefac89c2e498716ec65c9b001d37f41a4f711e4f30b73a1dc898072a3b583",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.187.0.tgz"
+      },
+      "1.186.0": {
+        "digest": "6ebbb3b7ff4eda2fcf1bef88452cd9a472e04a4a53da314e4262eb18c083b7ba",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.186.0.tgz"
+      },
+      "1.185.0": {
+        "digest": "3065ff379dddf03c47641ada66c57a96405613f37971c14e915ed3e01a8d614a",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.185.0.tgz"
+      },
+      "1.184.0": {
+        "digest": "bc26d60a754fec3292fb82623983bcf35c0e8cd767bd2345fa29b39ffff75ac9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.184.0.tgz"
+      },
+      "1.183.1": {
+        "digest": "7938a463c3c6c7b018d013f4556c836a3604c7274e69f6237d6a5043e3a99b3c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.183.1.tgz"
+      },
+      "1.183.0": {
+        "digest": "8efcc64e2708e612ab4b4c664d6de15cbd3e15ec31106443f7b927ba8c7ec529",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.183.0.tgz"
+      },
+      "1.182.4": {
+        "digest": "12c9ea1aa401a1b2fa8453e4f9dc0a9e4cf5f31b5313f9fc9e26b78768636d7d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.182.4.tgz"
+      },
+      "1.182.3": {
+        "digest": "32c889520cf235896486a1f6ee8d5df084b9f5f94afde48204c5892a71e2131f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.182.3.tgz"
+      },
+      "1.182.2": {
+        "digest": "2279d7662e06416ca1ce25cfcd33d92f778a1560bc40284c05691f85b0127151",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.182.2.tgz"
+      },
+      "1.182.1": {
+        "digest": "317cf5c88b7ac5d083ff4dbcce1cf46b2670fdbbac19214512167cf828d6b2b9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.182.1.tgz"
+      },
+      "1.182.0": {
+        "digest": "89526c984f82de120efaa66f044144b8fab53b51a39abd18127f066f15607979",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.182.0.tgz"
+      },
+      "1.181.6": {
+        "digest": "bf1389ae450328e26a7ab622b3b6ece309733d6fee745f6dd79a0cd8f3f855b2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.181.6.tgz"
+      },
+      "1.181.5": {
+        "digest": "358c25b98090cdaefa1b4fb4ee401dc4b4e8d205c96430d79e421d8eb3528ce8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.181.5.tgz"
+      },
+      "1.181.4": {
+        "digest": "6bf220afbe9915744137d0039d3d8e909cc6d2ff5b9f0ecf113b8c78d21837e8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.181.4.tgz"
+      },
+      "1.181.3": {
+        "digest": "1c1a5456435ad59abfae793017be620a07aebb20ca1b4b7fc0dccf06b4c03b43",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.181.3.tgz"
+      },
+      "1.181.2": {
+        "digest": "aba521830aef3bcbf95ec3d15031f9c5d5957f1a2a39d144666e072ca09ced2d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.181.2.tgz"
+      },
+      "1.181.1": {
+        "digest": "551f4834fd5e0c1023a21dc9b39d30db6aafd031e6b9bafafb58ec973b4d4346",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.181.1.tgz"
+      },
+      "1.181.0": {
+        "digest": "8644d2c05eb5f4f615e18ea2fcff970fbcda8149fe9b28c8fb894f118bbdcffd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.181.0.tgz"
+      },
+      "1.180.1": {
+        "digest": "25306956264c01893dfc0ec8fb2637084206899f7b843f41f554dc784347dfe1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.180.1.tgz"
+      },
+      "1.180.0": {
+        "digest": "89a907cb164941f3de3e95acd6f4a7994d79543f3e7799d4a2d6cc632b688cbd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.180.0.tgz"
+      },
+      "1.179.7": {
+        "digest": "15bdc715270a86ffa55f0cfb1a917c4917ec8d85addeac2aec911487a33f3684",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.179.7.tgz"
+      },
+      "1.179.6": {
+        "digest": "29840c3391f56abb8b1780dae5e9e9b7fbeaa079502efbf004ac5e42a27d4fd1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.179.6.tgz"
+      },
+      "1.179.5": {
+        "digest": "26b94677b9f90283ce27e13efcfaff38999cc6db2af8b7030991d52531ef2a2e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.179.5.tgz"
+      },
+      "1.179.4": {
+        "digest": "f0fed7dc80b4dc2e30f86723c6ab5fc3290b88f81433a94b70ed2466b937870c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.179.4.tgz"
+      },
+      "1.179.3": {
+        "digest": "483d37333902f1b150f1da588a3a1497dd996cb3ad916d498a86180e73c82719",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.179.3.tgz"
+      },
+      "1.179.2": {
+        "digest": "b71c7f408dbe5aafd66878a0fa2ff9f5e4a6b129266ef3cee126d8bcadeb41e3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.179.2.tgz"
+      },
+      "1.179.1": {
+        "digest": "f7e0543b014ea1c0e17d4f989ef87610f7b54175d8d1404cf392393ca009aea8",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.179.1.tgz"
+      },
+      "1.179.0": {
+        "digest": "99ea3abdddb894c3918213e0b725e7058d47167ef91439aab5cd826460d6479e",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.179.0.tgz"
+      },
+      "1.178.10": {
+        "digest": "e5266cea27a7b05269e5af3ece29da2b76477eab6cb13882e5392cf1e1e1ea64",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.10.tgz"
+      },
+      "1.178.9": {
+        "digest": "9d3aad87d64351431184aa0a4708e6117c76c2854d06db813a6332d28c1fa0fd",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.9.tgz"
+      },
+      "1.178.8": {
+        "digest": "c979a832b3ba26003dfac43c433d3cb9cf1f55d39a7c268ae58a2535d6e27eb3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.8.tgz"
+      },
+      "1.178.7": {
+        "digest": "cb60c15437cd764c1326423da10917cd18f67f94d4cde522382c4e4240ab3944",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.7.tgz"
+      },
+      "1.178.6": {
+        "digest": "44209ed852ac441e2df01b042fae0a4b6afecdc09db3ef8ce84ed3251c56731d",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.6.tgz"
+      },
+      "1.178.5": {
+        "digest": "7ef8b7086403a7d1f2772528d2224c88ad1a5387cd1f612e3cd9a2ed6a74bff0",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.5.tgz"
+      },
+      "1.178.4": {
+        "digest": "13349b95b82a6b424b4335307a2780f7d0736fb312add3d7d72f1cf26c494715",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.4.tgz"
+      },
+      "1.178.3": {
+        "digest": "4bc12fcc88f59be6889e0e86cc2d5cf96b37113f0cbdf6cec8cc26dbef8a255c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.3.tgz"
+      },
+      "1.178.1": {
+        "digest": "2edbe67a7b01611cec5dbaeb8bdfef9358925e8df4f8de8fbe87417014ef4161",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.1.tgz"
+      },
+      "1.178.0": {
+        "digest": "e72c8b378efaf681245483a5ec7fe03ba01c4cfb7f6017ae41e3279a4b80e8c5",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.178.0.tgz"
+      },
+      "1.177.9": {
+        "digest": "fe5155e055001e01909baa5394b58c3579cfa1bcd648cc86387cd9353ce9a8f1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.9.tgz"
+      },
+      "1.177.8": {
+        "digest": "83272d730029db365ef8be96df2be60b93bd658d80497be180ccfb242e92db21",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.8.tgz"
+      },
+      "1.177.7": {
+        "digest": "b733bdb743d24ce6749d21546663b4286116b7dff2afc1dd88fbc56c8e03d235",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.7.tgz"
+      },
+      "1.177.6": {
+        "digest": "85a7e4dbc1263af719a44830fa00cb2b52bd4d3188b82196cd7a8e07e3df755c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.6.tgz"
+      },
+      "1.177.5": {
+        "digest": "cce1f440c4829e1015fb2b062deaf5775ba07f9410759514b27f5c4a7f6c58fc",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.5.tgz"
+      },
+      "1.177.4": {
+        "digest": "58cfc93712b16d5f671649067368b00ce54cd16928d1b36c84eecedd762844a2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.4.tgz"
+      },
+      "1.177.3": {
+        "digest": "96cc77a51426939fcc5a042c5125e91644a2b4379da6eb9d6ed7ed13b793ca99",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.3.tgz"
+      },
+      "1.177.2": {
+        "digest": "63d22365243414ff97e5dbb406670ca9b56c442844e73e996093eef3391cd987",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.2.tgz"
+      },
+      "1.177.1": {
+        "digest": "e8c318fab40cb6d4a3ccfd30bbf3d73b13959c2e88b4faeb3fabbef6481cfba6",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.1.tgz"
+      },
+      "1.177.0": {
+        "digest": "1acfe2d2bc44ab573460229a0e8e132b3ab516cde82400b53066b126dcc91a3b",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.177.0.tgz"
+      },
+      "1.176.0": {
+        "digest": "5c4990b81658ab5a88d3320c43cbadcc9e32ad86f0a2325c4bf139f3cf257ec4",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.176.0.tgz"
+      },
+      "1.175.0": {
+        "digest": "7f23f3f8eb43bd3f61188ad0c913c4f38059aec4828ef74cb7fc204265e8a7d1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.175.0.tgz"
+      },
+      "1.174.5": {
+        "digest": "73b743e9a4edbd18dca5dc3f5283b358af10741ff405f56fd8c0250a19075a02",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.174.5.tgz"
+      },
+      "1.174.4": {
+        "digest": "4bafc29b49a2728f210879da652775d05a197cc22389cbe131da3d055385530f",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.174.4.tgz"
+      },
+      "1.174.3": {
+        "digest": "5288ec6ee5c564b4112d8d9b0ee244780739b74476bd7be92c73b8bf73498da2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.174.3.tgz"
+      },
+      "1.174.2": {
+        "digest": "55aec72c116855ff61a93a9a6d1fa6ad32a6daebb1ab9628dac17aaed500508c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.174.2.tgz"
+      },
+      "1.174.1": {
+        "digest": "d8ef9a1c322b00020dae961151bfd381ddaae223873f36ec49f41e5a5bb8d7b7",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.174.1.tgz"
+      },
+      "1.174.0": {
+        "digest": "5c7d8c832b2ae452a9b16fbc55d7c33dc3df4216cb71b77a983a46248cac232c",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.174.0.tgz"
+      },
+      "1.173.2": {
+        "digest": "cfceb51f3d1648a5fc98f710881db7edd2b0957db2829d31bc40397ddd050de1",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.173.2.tgz"
+      },
+      "1.173.1": {
+        "digest": "f35aa043376a4634899ea8fe3779f6de8ab19878fd0afae99069e434e192ccec",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.173.1.tgz"
+      },
+      "1.173.0": {
+        "digest": "c5bc4a78ee4bd307da316f5e13b69ff12f196957fdecf86384fe47d9f6c85816",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.173.0.tgz"
+      },
+      "1.172.4": {
+        "digest": "f63f7292ee46920c6dfc7f8538a76c4b24a184d144db7fe6ccd4e6d8e451cbe2",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.172.4.tgz"
+      },
+      "1.172.3": {
+        "digest": "65785525138da97557b5ca774464a242e70fe0e2d66345324c52668a395c7120",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.172.3.tgz"
+      },
+      "1.172.2": {
+        "digest": "13935e5b9d102073ea5e30d7d9c9aca1c7a357a897a06251e55601368b8bae45",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.172.2.tgz"
+      },
+      "1.172.1": {
+        "digest": "75c9485de1666e89b3a4386cf689d7cf75b70817653d15639a3f52e934bfcda9",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.172.1.tgz"
+      },
+      "1.172.0": {
+        "digest": "c5e8c970be90f29a2fcbff50416bea470001c30f50bd3d5b4f97ccc328f55f54",
+        "url": "https://gitlab-charts.s3.amazonaws.com/iam-data-access-1.172.0.tgz"
+      }
+    },
     "knative": {
       "0.10.0": {
         "digest": "12655009ff7fd591a16a3589005f1063d9eec1cc5ecf27e1f48d859e62486b10",
@@ -83497,6 +85171,18 @@
       }
     },
     "openbao": {
+      "1.3.1": {
+        "digest": "f5cefefe5f2dd69e093960380f82d19c9e93f512f5285b0a167468eefad8d367",
+        "url": "https://gitlab-charts.s3.amazonaws.com/openbao-1.3.1.tgz"
+      },
+      "1.3.0": {
+        "digest": "fd8ea8b6eae33f7fa2a1b69878bf0756117fd143fbf5b3161f2ad2967d88dfe3",
+        "url": "https://gitlab-charts.s3.amazonaws.com/openbao-1.3.0.tgz"
+      },
+      "1.2.5": {
+        "digest": "9b5635434c5b54f8c8d85817cf9d4b22851a6a41db89fb69af3fa46e885b4345",
+        "url": "https://gitlab-charts.s3.amazonaws.com/openbao-1.2.5.tgz"
+      },
       "1.2.4": {
         "digest": "98d69a00c9e976cf021bb1f1c505c1aeb9504b826714e185a52d6d58569287d7",
         "url": "https://gitlab-charts.s3.amazonaws.com/openbao-1.2.4.tgz"
@@ -83528,6 +85214,14 @@
       "1.0.0": {
         "digest": "5b4d27c05f088267c3a77d42df9daf85874ca7b58568aa36958b0bc2cd51c1ec",
         "url": "https://gitlab-charts.s3.amazonaws.com/openbao-1.0.0.tgz"
+      },
+      "0.20.5": {
+        "digest": "4a24341bd785509740897b8742933165662c13cb8db66fd3445bb042673926be",
+        "url": "https://gitlab-charts.s3.amazonaws.com/openbao-0.20.5.tgz"
+      },
+      "0.20.4": {
+        "digest": "e7f1b52db1f50a8d39e05c60651e0c26343514a447a848cb6075b4937c0026ca",
+        "url": "https://gitlab-charts.s3.amazonaws.com/openbao-0.20.4.tgz"
       },
       "0.20.3": {
         "digest": "680e5f3f16f0ef5ad91375b89475d5ede379639c4bb1ede489c34e512d984917",
@@ -84371,9 +86065,21 @@
   },
   "jetstack": {
     "cert-manager": {
+      "v1.22.0": {
+        "digest": "32282a777ad6a5719960dc9792877520bfa209dd5344e27f642860f28bd19301",
+        "url": "charts/cert-manager-v1.22.0.tgz"
+      },
+      "v1.22.0-beta.0": {
+        "digest": "9d3f40c2cb8af416ce5c0aa225d38d53dde106ad9a1ab41f0563f13ec65f8936",
+        "url": "charts/cert-manager-v1.22.0-beta.0.tgz"
+      },
       "v1.22.0-alpha.0": {
         "digest": "2f69c97394eb0653ad448e590b579835b3752daf54f7fc39413fdbf118ad850c",
         "url": "charts/cert-manager-v1.22.0-alpha.0.tgz"
+      },
+      "v1.21.4": {
+        "digest": "5c5c7bc9ef81192ea5b4e3f32cf5d1524557d39c26b86ef4f3ebd96429750ae2",
+        "url": "charts/cert-manager-v1.21.4.tgz"
       },
       "v1.21.3": {
         "digest": "9ec67938b2981d8b333af61b3fcf53e26b4f6f5deb7ccda3de4ea116bb373a17",
@@ -85869,6 +87575,10 @@
       }
     },
     "cert-manager-istio-csr": {
+      "v0.20.0": {
+        "digest": "9c7fe76a5914d2feb9f6979afeba37a3463b7559eb499b61b38f90c0f6d9a7dd",
+        "url": "charts/cert-manager-istio-csr-v0.20.0.tgz"
+      },
       "v0.19.1": {
         "digest": "295c85d1bc8c4cb2fe5feb13c9f5352055ec1d07261a81a5524a2ff41c2d412c",
         "url": "charts/cert-manager-istio-csr-v0.19.1.tgz"
@@ -86413,6 +88123,10 @@
   },
   "nextcloud": {
     "nextcloud": {
+      "9.4.7": {
+        "digest": "b95ff8595a0d90509ab9fe3512961a145bddda18985d24536919f4ca6961dc61",
+        "url": "https://github.com/nextcloud/helm/releases/download/nextcloud-9.4.7/nextcloud-9.4.7.tgz"
+      },
       "9.4.6": {
         "digest": "83dd5e141a48386d62d706df11c165ac4e56d38d90b3b5a51a8a143710a437b7",
         "url": "https://github.com/nextcloud/helm/releases/download/nextcloud-9.4.6/nextcloud-9.4.6.tgz"
