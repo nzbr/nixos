@@ -25,16 +25,15 @@ with builtins; with lib;
   nix = {
     extraOptions = ''
       experimental-features = nix-command flakes
+      ${optionalString config.nzbr.agenix.enable "netrc-file = ${config.nzbr.assets."cache-netrc"}"}
     '';
 
     settings = {
       substituters = [
-        # "https://thefloweringash-armv7.cachix.org"
-        "https://nzbr-nix-cache.s3.eu-central-1.wasabisys.com"
+        "https://u523435-sub5.your-storagebox.de"
       ];
       trusted-public-keys = [
-        # "thefloweringash-armv7.cachix.org-1:v+5yzBD2odFKeXbmC+OPWVqx4WVoIVO6UXgnSAWFtso="
-        "nzbr-nix-cache.s3.eu-central-1.wasabisys.com:3BzCCe4Frvvwamd5wibtMAcEKwbVs4y2xKUR2vQ8gIo="
+        "u523435-sub5.your-storagebox.de:L8hgIH3sheEjFLfrY2xHwm7Lm2bnMcETsF4pI3tvlok="
       ];
       auto-optimise-store = true;
     };
