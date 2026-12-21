@@ -50,12 +50,21 @@ in
       };
       systemd = {
         packages = optional cfg.tailscale config.services.tailscale.package;
+        storePaths = optional cfg.tailscale config.services.tailscale.package;
+        extraBin = {
+          busybox = "${pkgs.busybox}/bin/busybox";
+          tailscale = mkIf cfg.tailscale "${config.services.tailscale.package}/bin/tailscale";
+        } // (
+          mapAttrs
+            (n: v: mkDefault "${pkgs.busybox}/bin/${n}")
+            (readDir "${pkgs.busybox}/bin")
+        );
         contents = {
           "/etc/ssl/certs/ca-certificates.crt".source = pkgs.runCommand "ca-bundle.crt" { } "cp ${pkgs.cacert}/etc/ssl/certs/ca-bundle.crt $out";
-          "/root/.profile".text = concatStringsSep "\n" (
+          "/var/empty/.profile".text = concatStringsSep "\n" (
             [ "journalctl --boot --no-pager --output=short-monotonic _TRANSPORT=kernel + _PID=1" ]
             ++ optional cfg.luks "cryptsetup-askpass"
-            ++ map (vol: "zfs load-key ${vol} && killall zfs") cfg.zfs
+            ++ map (vol: "zfs load-key ${vol} && systemctl restart zfs-import-${vol}.service") cfg.zfs
           );
         };
         services.tailscaled = mkIf cfg.tailscale {
