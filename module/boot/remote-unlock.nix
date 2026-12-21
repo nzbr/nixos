@@ -55,9 +55,16 @@ in
           busybox = "${pkgs.busybox}/bin/busybox";
           tailscale = mkIf cfg.tailscale "${config.services.tailscale.package}/bin/tailscale";
         } // (
+          let
+            busyboxBins = readDir "${pkgs.busybox}/bin";
+            coreutilsBins = readDir "${pkgs.coreutils}/bin";
+          in
           mapAttrs
             (n: v: mkDefault "${pkgs.busybox}/bin/${n}")
-            (readDir "${pkgs.busybox}/bin")
+            (removeAttrs
+              busyboxBins
+              (attrNames coreutilsBins)
+            )
         );
         contents = {
           "/etc/ssl/certs/ca-certificates.crt".source = pkgs.runCommand "ca-bundle.crt" { } "cp ${pkgs.cacert}/etc/ssl/certs/ca-bundle.crt $out";
