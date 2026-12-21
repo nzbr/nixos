@@ -18,3 +18,20 @@ jobs:
   iso:
     uses: ./.github/workflows/on_iso.yml
     secrets: inherit
+
+  deploy:
+    name: Deploy 📦
+    needs:
+      - build
+      - iso
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Push to deploy
+        run: git push origin "$GITHUB_SHA:refs/heads/deploy"
