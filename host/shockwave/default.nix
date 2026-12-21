@@ -22,6 +22,8 @@ in
 
 with builtins; with lib; {
 
+  imports = [ inputs.nixos-hardware.nixosModules.raspberry-pi-3 ];
+
   nzbr = {
     system = "aarch64-linux";
     patterns = [ "common" ];
@@ -47,8 +49,8 @@ with builtins; with lib; {
   boot = {
     loader.systemd-boot.enable = true;
     loader.efi.canTouchEfiVariables = true;
+    loader.generic-extlinux-compatible.enable = false;
 
-    kernelPackages = pkgs.linuxKernel.rpiPackages.linux_rpi3; # RPi Kernel is needed for the hifiberry module
     kernelParams = [ "console=tty1" ];
 
     initrd.includeDefaultModules = false; # NixOS tries to load ahci per default, which the RPi kernel does not have
@@ -95,7 +97,7 @@ with builtins; with lib; {
     # deviceTree = {
     #   enable = true;
     #   overlays = [
-    #     "${pkgs.linuxKernel.rpiPackages.linux_rpi3.kernel}/dtbs/overlays/hifiberry-dacplus.dtbo"
+    #     "${config.boot.kernelPackages.kernel}/dtbs/overlays/hifiberry-dacplus.dtbo"
     #   ];
     # };
     bluetooth = {

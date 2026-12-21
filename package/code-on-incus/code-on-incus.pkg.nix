@@ -16,7 +16,7 @@ buildGoModule rec {
   src = inputs.code-on-incus;
   patches = [ ./skip-nic-security-on-wsl.patch ];
 
-  vendorHash = "sha256-8vpdfCF/kNspxncEKuFpIVzKuOSzo+rGy4i3+l++H2o=";
+  vendorHash = "sha256-SfS6pIJYzwNNVOmfCizF2v3yFyb2MYGeq7+LTMGTq14=";
   subPackages = [ "cmd/coi" ];
 
   nativeBuildInputs = [ pkg-config makeWrapper ];

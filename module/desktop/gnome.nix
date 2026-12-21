@@ -8,18 +8,20 @@ let
     caffeine
     dash-to-panel
     gsconnect
-    hibernate-status-button
+    hibernate-power-menu
     user-themes
   ];
 in
 {
   options.nzbr.desktop.gnome = with types; {
     enable = mkEnableOption "GNOME Desktop Environment";
+    accentColor = mkOption {
+      default = "#6916A3";
+      type = str;
+    };
   };
 
   config = mkIf config.nzbr.desktop.gnome.enable {
-    nzbr.desktop.theme.enable = true;
-
     services.desktopManager.gnome = {
       enable = true;
     };
@@ -80,6 +82,7 @@ in
           );
       in
       {
+        gtk.iconTheme.name = "Papirus-dark";
         dconf.settings = lib.mkIf config.services.desktopManager.gnome.enable {
           "org/gnome/desktop/background" = {
             picture-options = "zoom";
@@ -89,7 +92,6 @@ in
             show-desktop-icons = false;
           };
           "org/gnome/desktop/interface" = {
-            gtk-theme = "Pop-dark";
             icon-theme = "Papirus-Dark";
           };
           "org/gnome/desktop/screensaver" = {
@@ -153,10 +155,10 @@ in
           "org/gnome/shell/extensions/dash-to-panel" = {
             appicon-margin = 2;
             appicon-padding = 6;
-            dot-color-1 = config.nzbr.desktop.theme.accentColor;
-            dot-color-2 = config.nzbr.desktop.theme.accentColor;
-            dot-color-3 = config.nzbr.desktop.theme.accentColor;
-            dot-color-4 = config.nzbr.desktop.theme.accentColor;
+            dot-color-1 = config.nzbr.desktop.gnome.accentColor;
+            dot-color-2 = config.nzbr.desktop.gnome.accentColor;
+            dot-color-3 = config.nzbr.desktop.gnome.accentColor;
+            dot-color-4 = config.nzbr.desktop.gnome.accentColor;
             dot-color-dominant = false;
             dot-color-override = true;
             dot-position = "TOP";

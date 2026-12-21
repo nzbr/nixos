@@ -89,7 +89,6 @@ in
     };
 
     initrd = {
-      systemd.enable = false;
       availableKernelModules = [
         "uhci_hcd"
         "xhci_pci"

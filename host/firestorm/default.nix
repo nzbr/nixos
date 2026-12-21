@@ -82,7 +82,6 @@ in
     };
 
     initrd = {
-      systemd.enable = false;
       availableKernelModules = [
         "ata_piix"
         "uhci_hcd"
@@ -127,6 +126,7 @@ in
   services.qemuGuest.enable = true;
 
   networking = {
+    useNetworkd = true;
     nameservers = [ "8.8.8.8" "8.8.4.4" ];
     interfaces.ens3 = {
       useDHCP = true;
