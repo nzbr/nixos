@@ -62,7 +62,10 @@ in
         contents = {
           "/etc/ssl/certs/ca-certificates.crt".source = pkgs.runCommand "ca-bundle.crt" { } "cp ${pkgs.cacert}/etc/ssl/certs/ca-bundle.crt $out";
           "/var/empty/.profile".text = concatStringsSep "\n" (
-            [ "journalctl --boot --no-pager --output=short-monotonic _TRANSPORT=kernel + _PID=1" ]
+            [
+              "export PS1='[\\h initrd \\w]\\$'"
+              "journalctl --boot --no-pager --output=short-monotonic _TRANSPORT=kernel + _PID=1"
+            ]
             ++ optional cfg.luks "cryptsetup-askpass"
             ++ map (vol: "zfs load-key ${vol} && systemctl restart zfs-import-${vol}.service") cfg.zfs
           );
