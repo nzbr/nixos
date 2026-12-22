@@ -26,6 +26,7 @@ with builtins; with lib; {
             if [ -f "$HOME/.zshrc" ]; then
               mkdir -p "$HOME/.cache/antidote"
               ln -sf "${pkgs.antidote}/share/antidote/antidote.zsh" "$HOME/.cache/antidote/antidote.zsh"
+              ln -sf "${pkgs.antidote}/share/antidote/functions" "$HOME/.cache/antidote/functions"
             fi
           '';
           createFileEntries = dir:
